@@ -20,6 +20,7 @@ Before recommending a new topic, title, script, thumbnail, or channel change:
 
 ## Dedicated title and script standards
 - [Title, Hook & Script Playbook](LONG-FORM/TITLE-SCRIPT-PLAYBOOK.md) — four-part title ingredients, opening-hook structure, script flow, information-gain test, dos/don'ts, and review checklist. Use it for every title and script.
+- [Competitor Title & Story-Gap Validation SOP](LONG-FORM/COMPETITOR-TITLE-VALIDATION.md) — the required 5–10 competitor-title handoff, originality checks, GO / PIVOT / STOP decision, and two-hour default validation cap.
 
 
 ### Story and content strengths observed so far
@@ -43,6 +44,17 @@ Keep the current TayReese NASCAR thumbnail template for now. The reviewed Dodge 
 Preserve the recognizable visual identity while improving individual executions. The template is not yet proven by controlled testing; do not declare it a guaranteed CTR winner or a failure based on one thumbnail or roughly 11 uploads.
 
 See the dedicated [Thumbnail Playbook](LONG-FORM/THUMBNAIL-PLAYBOOK.md) for the detailed rules and checklist.
+
+## 1A. Required competitor-title validation workflow
+
+Before approving a new story or final title, use the [Competitor Title & Story-Gap Validation SOP](LONG-FORM/COMPETITOR-TITLE-VALIDATION.md).
+
+- ChatGPT first proposes a pillar-aligned story hypothesis and useful search phrases; search-result titles are not presented as final TayReese titles.
+- TayReese searches YouTube and returns approximately 5–10 relevant competitor titles for validation.
+- We compare the actual coverage—not just title wording—and identify a specific, evidence-supported story gap.
+- We issue a clear GO / PIVOT / STOP decision before scripting or final title selection.
+- Competitor titles are research inputs only. Never copy them, lightly rewrite them, or assume their performance transfers to TayReese.
+- Keep validation within a **two-hour maximum by default**. Continue beyond that only with explicit approval for the specific story. If no defensible gap is found within the limit, narrow, pivot, or stop.
 
 ## 2. What to improve
 
