@@ -2,6 +2,8 @@
 
 **Primary channel reference:** [TayReese NASCAR Playbook](NASCAR-PLAYBOOK.md) — use this as the standing guide in every NASCAR planning, scripting, packaging, and analytics conversation.
 
+**Title/script standards:** [Title, Hook & Script Playbook](LONG-FORM/TITLE-SCRIPT-PLAYBOOK.md) — apply by default in all future title, hook, and script work.
+
 Use this as the central dated record of lessons that should carry across projects and chats.
 
 ## Current status
