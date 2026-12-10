@@ -4,7 +4,7 @@ Use this as the central dated record of lessons that should carry across project
 
 ## Current status
 
-No format-specific incidents or experiments have been entered in this folder yet. Add verified observations as they occur; do not backfill guesses.
+One provisional long-form observation / experiment setup has been recorded below. No confirmed format-specific mistakes have been established yet; add verified observations as they occur and do not backfill guesses.
 
 ## Entry template
 
