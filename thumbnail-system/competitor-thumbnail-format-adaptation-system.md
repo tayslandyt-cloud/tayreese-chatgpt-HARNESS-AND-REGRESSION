@@ -196,3 +196,62 @@ For TayReese NASCAR content:
 ## How to Invoke This System
 
 When I upload a competitor thumbnail and provide my video title or topic, run the **Competitor Thumbnail Format Adaptation System**. Return the complete generation sheet and image-generation prompt. Do not generate the final image until I explicitly ask you to create it.
+
+
+---
+
+## 11. New approved format: Framed Subject + Exclusive-Style Badge
+
+**Status:** Approved TayReese composition option, based on the Joey Logano 832 Laps Led Version 3 demo (2026-12-10). This is a reusable option—not a mandatory layout for every upload.
+
+### Purpose
+Use this format when the story benefits from a clearly separated human portrait, a large featured car/team subject, and a small editorial category badge. The badge must describe the content honestly. It must not falsely imply privileged access or breaking news.
+
+### Layout recipe
+- **Portrait panel:** A square or near-square portrait box on the left, with a clean contrasting border. Use the most relevant driver, owner, crew chief, or other person.
+- **Featured-subject panel:** A large rectangular framed image to the right, featuring the correct car/team/action subject. A bright yellow border is an approved TayReese treatment for this version.
+- **Badge:** A compact red badge beneath or overlapping the portrait panel, with white uppercase text. “EXCLUSIVE” is allowed only when the content genuinely is exclusive. Otherwise use accurate alternatives such as “SEASON BREAKDOWN,” “DRIVER REPORT,” “TECHNICAL ANALYSIS,” or omit the badge.
+- **Pointer:** An optional red arrow or marker may point toward the featured car or a meaningful verified detail. Use it only when it improves the read; do not add it automatically.
+- **Headline zone:** A strong bottom text band or clear lower area. Use white setup wording and a bright-yellow punchline, with dark outline/shadow for mobile readability.
+- **Background:** Dark, subdued NASCAR setting. Keep the portrait, car, badge, and headline distinct.
+
+### TayReese styling
+- Foundation: black/charcoal.
+- Setup text: white.
+- Punchline/emphasis: bright yellow.
+- Optional secondary graphics: red, used sparingly for the badge, pointer, or authentic racing details.
+- Orange remains a restrained channel-brand accent; it does not replace the yellow headline emphasis.
+- Use bold condensed uppercase typography with a dark edge/shadow.
+
+### What to preserve from the competitor reference
+- The general idea of a distinct human portrait area.
+- A large, separately framed featured-car image.
+- A small editorial badge that quickly labels the story.
+- A directional pointer only when it serves a real focal point.
+- A bold lower headline with a clear white/yellow hierarchy.
+
+### What TayReese changes
+- Create a new independent grid, border proportions, spacing, crop, and panel geometry; do not trace the competitor's exact frame or placement.
+- Use original, accurate NASCAR imagery and the correct driver/car/team.
+- Replace the competitor's logos and branding with only relevant, verified identity details—or omit logos.
+- Use TayReese's own typography, white/yellow text hierarchy, and controlled red accents.
+- Write a story-specific headline rather than reusing competitor wording.
+- Treat “EXCLUSIVE” as a factual claim, not decoration. If exclusivity is not substantiated, choose a truthful badge or none.
+- Change the layout when recent uploads already use a similar portrait-left / framed-car-right silhouette.
+
+### Prompt module
+“Create an original 16:9 TayReese NASCAR YouTube thumbnail using a split framed composition: a square portrait panel on the left, a large independently composed featured-car panel on the right with a clean bright-yellow frame, and a compact red editorial badge below the portrait. Use a dark charcoal racing environment, bold condensed distressed white setup text and bright-yellow punchline in a strong bottom headline band. An optional red pointer may direct attention to a real, relevant car/story detail. Keep the panels, spacing, crop, artwork, and graphic geometry original; do not trace or reproduce a competitor's exact thumbnail. Use only accurate story-relevant people, cars, numbers, teams, and claims. Badge wording must be truthful: use EXCLUSIVE only for genuinely exclusive content; otherwise use an accurate label such as SEASON BREAKDOWN or TECHNICAL ANALYSIS. Keep one obvious focal point and strong mobile-size readability.”
+
+### Required keep/change comparison
+For each use, document:
+1. **Extracted:** portrait panel, featured-subject frame, badge function, optional pointer, headline hierarchy, dark contrast.
+2. **Kept:** human + car storytelling when relevant, separation of portrait and car, clear visual hierarchy, high contrast, quick editorial label.
+3. **Changed:** actual panel geometry, subject crop/placement, border treatment, badge wording/design, arrow design/placement, artwork, background details, and headline copy.
+4. **Reason:** explain how each change makes the result fit the specific TayReese story and avoids a near-copy or repetitive channel layout.
+
+### Guardrails
+- The frame, badge, and arrow are optional tools, not required decorations.
+- Do not use “EXCLUSIVE” unless the video is genuinely exclusive.
+- Never invent team logos, sponsor marks, car numbers, driver likenesses, race results, or story claims.
+- Use licensed/authentic photography for final production when accuracy matters; AI-generated mockups are concept art, not proof of an actual livery or event.
+- Rotate this format with single-subject hero, action-led, technical close-up, and other approved compositions. Do not make it the default for every upload.
