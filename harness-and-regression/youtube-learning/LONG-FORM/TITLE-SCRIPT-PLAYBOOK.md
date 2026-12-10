@@ -161,3 +161,8 @@ Before finalizing a NASCAR story or generating final TayReese titles, follow the
 Ignore vidIQ's Overall Score, Keyword Score, and color label when making the editorial decision. Use the [Competitor Title & Story-Gap Validation SOP](COMPETITOR-TITLE-VALIDATION.md) for the actual view benchmarks and decision rules.
 
 **Quick reference:** 100K+ relevant views = high-view result; 250K+ or roughly 3x a channel's normal performance = breakout; 25K+ relevant-video median = a useful initial signal, with 50K+ stronger. Aim for at least three relevant videos at 25K+ including one at 100K+, or two smaller/mid-channel breakouts. These are screening thresholds, not guarantees. Use median, not a raw average distorted by outliers. Check age, VPH, subscriber count, relevance, and actual video coverage.
+
+
+## 11. vidIQ screenshot cheat sheet
+
+For every new topic, record all visible vidIQ search fields and interpret them consistently using the [vidIQ Search Snapshot Cheat Sheet](VIDIQ-SEARCH-SNAPSHOT-CHEAT-SHEET.md). Never use Overall Score or Keyword Score as the decision, never accept the displayed Avg Views without filtering relevant results and outliers, and never treat 0/60 In Title as proof that a story is uncovered. Use relevant-video median, channel-relative breakouts, video age, VPH, and verified coverage before deciding.
