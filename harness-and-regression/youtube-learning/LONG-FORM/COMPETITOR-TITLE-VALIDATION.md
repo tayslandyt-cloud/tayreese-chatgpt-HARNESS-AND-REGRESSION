@@ -173,3 +173,26 @@ If a keyword has a low Overall Score, very low search volume, and a 2.1M arithme
 ## vidIQ screenshot capture standard
 
 For every future vidIQ keyword/search screenshot, capture and interpret **every visible field**—search term, Keyword Score, Overall Score, Volume, Competition, VPH-over-time, Highest Views, Avg Views, Avg Subscribers, Avg Age, In Title, In Desc, Last 7 Days, Captions, top channels, and related keywords. Use the dedicated [vidIQ Search Snapshot Cheat Sheet](VIDIQ-SEARCH-SNAPSHOT-CHEAT-SHEET.md) for definitions, relevance filters, the worked NASCAR example, and the required worksheet. The cheat sheet is the source of truth for what to record, what to ignore, and what not to infer. In particular, never treat a displayed average or a zero title count as proof of typical NASCAR performance or an uncovered story.
+
+## Numeric vidIQ decision gate — what to look for and what to ignore
+
+Use the [vidIQ Search Snapshot Cheat Sheet](VIDIQ-SEARCH-SNAPSHOT-CHEAT-SHEET.md) and [vidIQ Validation Do / Don't Checklist](VIDIQ-VALIDATION-DO-DONT-CHECKLIST.md) as the required numeric gate.
+
+### What we want
+- **Competition: Low** is a favorable discovery signal, but it is not proof of an easy win.
+- Review roughly **20–30 search results** and aim to identify **5–10 genuinely Direct** videos.
+- A possible audience signal is **3 Direct videos at 25,000+ views, including at least 1 at 100,000+**, OR **2 credible smaller/mid-sized-channel breakouts at roughly 3x their normal views**.
+- A Direct-sample median of **25,000+** is useful; **50,000+** is stronger.
+- Check upload dates and VPH for recent momentum. Do not invent a universal VPH cutoff; compare relevant videos over a known time window and against their channel's normal pace.
+
+### What we avoid
+- Do not use Overall Score or Keyword Score as the editorial verdict.
+- Do not use Highest Views, displayed Avg Views, Avg Subscribers, or Avg Age to approve a story.
+- Do not use In Title / In Desc counts as proof of an uncovered angle. **0/60 does not mean nobody has covered it.**
+- Do not mix Adjacent or Irrelevant videos into the Direct sample.
+- Do not turn a Low competition label into an automatic GO.
+
+### What ChatGPT must investigate and report
+For every validation, report the Competition label and Volume, the number of reviewed results, Direct / Adjacent / Irrelevant counts, individual Direct-video views, upload ages, and VPH where available. Calculate the Direct median or state **INSUFFICIENT SAMPLE**. Then inspect what competitors actually explain, identify the strongest unanswered question, and list the evidence needed to test it.
+
+The numeric view signal only earns permission to continue into story-gap validation. A final GO still requires a distinct TayReese angle, actual competitor-coverage inspection, and a realistic evidence plan. Use **PIVOT**, **STOP**, or **INSUFFICIENT SAMPLE** honestly when those conditions are not met.
