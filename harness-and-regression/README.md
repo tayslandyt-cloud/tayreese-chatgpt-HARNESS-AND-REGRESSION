@@ -22,6 +22,10 @@ A practical guardrail system for TayReese's ChatGPT-assisted work. Its job is to
 - `PRE-FLIGHT-CHECKS.md` — checks before starting a task.
 - `FIX-VERIFICATION.md` — evidence that a correction actually worked.
 
+## Thumbnail variation standard
+
+Keep TayReese's recognizable visual identity while varying each upload's overall composition. Check the latest 3–5 thumbnails when available; avoid repeating the same face arrangement, subject placement, headline construction, and visual-clue treatment. Do not force novelty at the expense of clarity. See the thumbnail reference guide for the full variation checklist.
+
 ## Operating rules
 
 - Treat `CHANNEL-DNA.md` as the authoritative source for TayReese's permanent channel identity. Preserve its mission, pillars, audience promise, and editorial constraints unless the user explicitly changes them.
