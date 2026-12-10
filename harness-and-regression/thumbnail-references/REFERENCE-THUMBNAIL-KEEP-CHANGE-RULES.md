@@ -163,3 +163,97 @@ At phone-size scale, can a viewer immediately identify:
 If not, remove clutter, enlarge the main subject, simplify the text, or choose a better composition.
 
 **Permanent rule:** Keep the TayReese visual identity. Change the story-specific people, cars, clue, headline, and layout to fit each new idea. The reference is a design lesson—not a tracing template.
+
+
+---
+
+## Anti-repetition rules — keep the style, vary the design
+
+**Goal:** Every thumbnail should look like it belongs to TayReese, but two consecutive uploads should not look like the same template with different faces and cars.
+
+### What we KEEP every time
+
+- Bold, condensed, uppercase headline typography with a strong dark outline or shadow.
+- The white setup / yellow payoff text hierarchy when a two-line headline is the clearest option.
+- Strong contrast, a clear focal subject, and mobile-first readability.
+- Authentic NASCAR people, cars, teams, equipment, and settings.
+- One central story question and one visual clue.
+- A recognizable, restrained palette: black/charcoal foundation, white and yellow text, with red or team colors only when justified.
+- Clean visual hierarchy: the viewer should know where to look first, second, and third.
+
+These are identity rules, **not a fixed arrangement**. The same colors and typography can appear in very different compositions.
+
+### What we AVOID repeating
+
+Do not automatically reuse any of these from the previous upload:
+
+- The same face placement (for example, portrait panel on the right every time).
+- The same two-driver face-off with a car centered between them.
+- The same car-left / portrait-right arrangement.
+- The same bottom text block with identical proportions and line breaks.
+- The same arrow direction, arrow shape, red portrait frame, badge location, or circle treatment.
+- The same background type, crop, camera angle, or subject scale.
+- The same headline construction (such as always asking “CAN [TEAM] SAVE [THING]?”).
+- The same visual clue treatment if a different clue or no pointer would be clearer.
+
+A recurring element is allowed only when it is the strongest solution for the new story—not because it is convenient or familiar.
+
+### Composition rotation — choose by story, not by habit
+
+Rotate among these broad visual approaches when they fit the subject:
+
+1. **Single-subject hero:** one dominant car, driver, team, or technical object; minimal supporting elements.
+2. **Portrait + subject split:** one relevant person contrasted with the car/team/object.
+3. **Two-sided comparison:** two relevant people or competitors framing a central contrast; only for a genuine comparison.
+4. **Action-led scene:** race/event action fills most of the canvas; faces are secondary or omitted.
+5. **Technical close-up:** component, damage, setup detail, data/document, or mechanical clue is the hero; a person is optional.
+6. **Consequence / aftermath:** show the relevant result, empty space, changed situation, or verified aftermath rather than defaulting to a face-off.
+7. **Three-part evidence layout:** use only when the story genuinely requires three distinct pieces of evidence; otherwise it becomes clutter.
+
+Do not follow this list as a mandatory sequence. Pick the layout that best communicates this specific idea. It is better to repeat a layout occasionally than to force a confusing design just to be different.
+
+### Thumbnail-to-thumbnail variation check
+
+Before approving a new thumbnail, compare it with the most recent 3–5 TayReese thumbnails.
+
+- [ ] Does the overall composition differ from the immediately previous upload?
+- [ ] Is the main subject in a different position or given a different visual role?
+- [ ] Is the portrait count justified by this story, rather than copied from the last design?
+- [ ] Is the visual clue different and specific to this story?
+- [ ] Have we varied the crop, camera angle, background, or depth where useful?
+- [ ] Does the headline use a fresh, accurate phrase rather than a repeated formula?
+- [ ] Does it still clearly look like TayReese because of typography, contrast, palette, and hierarchy?
+
+If the new design matches the previous thumbnail in **three or more major layout choices** (subject placement, face count/placement, central image, text-block position, pointer/frame treatment, or background structure), redesign at least one major area. If it matches in four or more, treat it as a likely duplicate and start from a different composition.
+
+### What to go for
+
+- Distinct silhouettes and instantly understandable subject placement.
+- One strong image that communicates the story before the viewer reads the text.
+- Intentional negative space for the headline.
+- Different but coherent crops: close-up, wide action, low angle, side profile, or technical detail when authentic source imagery supports it.
+- A layout that makes the viewer curious about the *specific* story, not a generic NASCAR topic.
+- Consistent brand cues with flexible arrangement.
+
+### What to avoid
+
+- Template fatigue: same two faces, same car in the middle, same text at the bottom on every upload.
+- Decorative clutter: unnecessary arrows, circles, frames, badges, flames, sparks, or extra logos.
+- Repeating a headline formula even when the story's psychology is different.
+- Adding extra drivers just to fill empty corners.
+- Shrinking the car/action until faces and text take over the whole image.
+- Forcing a different layout so aggressively that the story becomes hard to understand.
+- Changing the palette, type identity, or contrast just to make a thumbnail look different.
+- Fake variety created by moving the same elements a few pixels while keeping the same overall silhouette.
+
+### Required planning output: variation decision
+
+Every new thumbnail brief must include:
+
+- **Previous thumbnail pattern:** Briefly identify the last design's composition and dominant visual arrangement. If previous thumbnails are unavailable, say so rather than guessing.
+- **What stays:** The TayReese identity cues retained.
+- **What changes:** The story-specific people, subject, clue, and headline.
+- **Anti-repeat move:** The major compositional change from the most recent upload.
+- **Why this layout wins:** Explain why this arrangement best communicates the new story.
+
+**Final rule:** Be consistent in brand identity, not repetitive in layout. The audience should recognize the creator—not predict the exact arrangement before the next thumbnail appears.
