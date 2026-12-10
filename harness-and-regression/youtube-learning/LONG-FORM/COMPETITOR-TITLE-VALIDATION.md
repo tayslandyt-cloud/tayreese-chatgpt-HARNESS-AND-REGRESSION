@@ -168,3 +168,8 @@ The view benchmarks establish whether there is a plausible audience signal; they
 ### Example interpretation
 
 If a keyword has a low Overall Score, very low search volume, and a 2.1M arithmetic average driven by giant channels, do not call it a strong keyword. Inspect the relevant results, calculate the relevant-video median, check smaller-channel breakouts and recent VPH, then decide whether the evidence supports GO, PIVOT, or STOP.
+
+
+## vidIQ screenshot capture standard
+
+For every future vidIQ keyword/search screenshot, capture and interpret **every visible field**—search term, Keyword Score, Overall Score, Volume, Competition, VPH-over-time, Highest Views, Avg Views, Avg Subscribers, Avg Age, In Title, In Desc, Last 7 Days, Captions, top channels, and related keywords. Use the dedicated [vidIQ Search Snapshot Cheat Sheet](VIDIQ-SEARCH-SNAPSHOT-CHEAT-SHEET.md) for definitions, relevance filters, the worked NASCAR example, and the required worksheet. The cheat sheet is the source of truth for what to record, what to ignore, and what not to infer. In particular, never treat a displayed average or a zero title count as proof of typical NASCAR performance or an uncovered story.
