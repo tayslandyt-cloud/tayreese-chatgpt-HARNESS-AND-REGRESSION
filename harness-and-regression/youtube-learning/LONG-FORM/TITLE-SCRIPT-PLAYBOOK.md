@@ -154,3 +154,10 @@ Before finalizing a NASCAR story or generating final TayReese titles, follow the
 - Preserve elements that repeatedly work.
 - Add confirmed mistakes and prevention checks to the [Central Learning Log](../LEARNING-LOG.md).
 - Use this playbook by default in every future TayReese NASCAR title, hook, and script conversation.
+
+
+## 10. vidIQ search validation — metrics that matter
+
+Ignore vidIQ's Overall Score, Keyword Score, and color label when making the editorial decision. Use the [Competitor Title & Story-Gap Validation SOP](COMPETITOR-TITLE-VALIDATION.md) for the actual view benchmarks and decision rules.
+
+**Quick reference:** 100K+ relevant views = high-view result; 250K+ or roughly 3x a channel's normal performance = breakout; 25K+ relevant-video median = a useful initial signal, with 50K+ stronger. Aim for at least three relevant videos at 25K+ including one at 100K+, or two smaller/mid-channel breakouts. These are screening thresholds, not guarantees. Use median, not a raw average distorted by outliers. Check age, VPH, subscriber count, relevance, and actual video coverage.
