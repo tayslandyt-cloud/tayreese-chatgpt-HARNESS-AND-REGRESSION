@@ -180,3 +180,8 @@ For detailed rules explaining what to preserve and what to change when adapting 
 Keep the TayReese brand identity consistent, but do not reuse the same overall layout upload after upload. Compare each new concept with the previous 3–5 thumbnails when available. Vary the composition, subject placement, portrait count, crop, visual clue, and headline construction when the story allows. Do not add faces, arrows, frames, or badges just to fill space. See [`thumbnail-references/REFERENCE-THUMBNAIL-KEEP-CHANGE-RULES.md`](thumbnail-references/REFERENCE-THUMBNAIL-KEEP-CHANGE-RULES.md) for the full keep/avoid list, layout rotation guidance, and variation checklist.
 
 **Brand consistency is not layout repetition:** preserve typography, contrast, palette, and clear hierarchy; redesign the arrangement around each video's unique story.
+
+
+## 14. Thumbnail idea development
+
+Before choosing a template or designing artwork, use [`thumbnail-references/THUMBNAIL-IDEA-WORKFLOW.md`](thumbnail-references/THUMBNAIL-IDEA-WORKFLOW.md). Start with the researched story truth and curiosity trigger, create three genuinely different visual concepts, choose the strongest, then write text and select people, outfit, clue, and composition. Score concepts for accuracy, clarity, curiosity, visual strength, distinctiveness, title partnership, and mobile readability. Do not begin by recycling a layout.
