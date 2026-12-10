@@ -1,5 +1,7 @@
 # TayReese NASCAR — Thumbnail Playbook
 
+> This is the detailed thumbnail reference. For the channel-wide operating rules covering stories, titles, scripts, thumbnails, analytics, and lessons learned, use the [TayReese NASCAR Playbook](../NASCAR-PLAYBOOK.md).
+
 **Status:** Active working standard — keep the current template and improve its execution.  
 **Last updated:** 2026-12-09  
 **Applies to:** Every TayReese NASCAR long-form video thumbnail and title/thumbnail packaging review.
