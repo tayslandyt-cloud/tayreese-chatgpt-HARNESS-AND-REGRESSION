@@ -62,6 +62,25 @@ Our target is to find topics already attracting meaningful views from channels w
 
 **Our strongest small-channel signal:** Avg Subscribers below **100K**, Avg Views at least **25K** (preferably **50K+**), and at least one genuinely Direct result with **100K+ views** from a channel under **100K subscribers**.
 
+
+
+### AVOID thresholds — red-line screening chart
+Use this as the quick pass / avoid chart for the smaller-channel search. If a metric falls on the AVOID side, do not advance that keyword as a promising small-channel opportunity based on the snapshot.
+
+| vidIQ field | WANT / PASS | AVOID / BELOW TARGET |
+|---|---:|---:|
+| **Highest Views** | **100,000+ views** | **Under 100,000 views** |
+| **Avg Views** | **25,000+ views** (50,000+ is stronger) | **Under 25,000 views** |
+| **Avg Subscribers** | **Under 100,000 subscribers** | **100,000+ subscribers** |
+
+**How to apply the chart:**
+- Highest Views under 100K = avoid this search as a proven small-channel reach opportunity.
+- Avg Views under 25K = avoid this search as a strong average-view opportunity.
+- Avg Subscribers at 100K or higher = avoid treating this result set as evidence that sub-100K channels are driving the views.
+- If any one of these fails, mark the snapshot **AVOID / DOES NOT MEET SMALL-CHANNEL TARGET** rather than calling it a pass. You may keep it in a separate research pile only if there is a clear, documented reason (for example, a directly relevant breakout from a sub-100K channel hidden inside a distorted average).
+- If a metric is missing or unreadable, mark it **NOT SHOWN**; do not guess or call it a pass.
+- These are our channel-selection rules, not a claim that the topic has no audience. Recheck individual Direct results before a final editorial decision.
+
 A search snapshot can pass this initial numeric screen and still fail the story test. We must inspect the actual Direct videos, their upload dates, their channels' normal performance, and their VPH. Keep the Direct-video median as the main comparison statistic; use vidIQ's displayed Avg Views as a screening clue, not unquestioned truth.
 
 ### In Title / In Desc
