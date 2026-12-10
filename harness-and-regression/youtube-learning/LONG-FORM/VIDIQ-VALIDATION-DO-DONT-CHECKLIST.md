@@ -164,6 +164,23 @@ Use these numbers as internal screening rules, not guaranteed performance predic
 | Possible audience GO signal | **3 Direct videos at 25K+ including 1 at 100K+**, OR **2 credible channels under 100K subscribers breaking out at ~3x normal**. | This is not a final GO until the story gap and evidence plan pass. |
 | Recent momentum | Verify actual dates and VPH trend across relevant videos. | Do not infer momentum from Last 7 Days count or one unclear VPH spike. |
 
+### AVOID thresholds — smaller-channel red line
+
+| vidIQ field | PASS / WANT | AVOID |
+|---|---:|---:|
+| **Highest Views** | **100K+ views** | **Under 100K views** |
+| **Displayed Avg Views** | **25K+ views** (50K+ stronger) | **Under 25K views** |
+| **Avg Subscribers** | **Under 100K subscribers** | **100K+ subscribers** |
+
+- [ ] If Highest Views is under **100K**, mark **AVOID** for the small-channel reach target.
+- [ ] If Avg Views is under **25K**, mark **AVOID** for the average-view target.
+- [ ] If Avg Subscribers is **100K or higher**, mark **AVOID** for the under-100K channel target.
+- [ ] If any one of the three metrics misses its target, label the snapshot **AVOID / DOES NOT MEET SMALL-CHANNEL TARGET**. Do not quietly round it up or treat it as a pass.
+- [ ] If a metric is missing, mark **NOT SHOWN**—never assume it passes.
+- [ ] Only retain a failed snapshot in a separate research pile when individual Direct results reveal a clearly documented sub-100K-channel breakout that the displayed averages conceal.
+
+This is a strict screening rule for the type of channel evidence we want, not proof that the subject has no audience. Continue to verify individual Direct videos and story coverage before a final editorial decision.
+
 ### Fields we still ignore as editorial verdicts
 
 Record these if visible, but **do not use them to decide GO / PIVOT / STOP**:
