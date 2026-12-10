@@ -174,25 +174,25 @@ If a keyword has a low Overall Score, very low search volume, and a 2.1M arithme
 
 For every future vidIQ keyword/search screenshot, capture and interpret **every visible field**—search term, Keyword Score, Overall Score, Volume, Competition, VPH-over-time, Highest Views, Avg Views, Avg Subscribers, Avg Age, In Title, In Desc, Last 7 Days, Captions, top channels, and related keywords. Use the dedicated [vidIQ Search Snapshot Cheat Sheet](VIDIQ-SEARCH-SNAPSHOT-CHEAT-SHEET.md) for definitions, relevance filters, the worked NASCAR example, and the required worksheet. The cheat sheet is the source of truth for what to record, what to ignore, and what not to infer. In particular, never treat a displayed average or a zero title count as proof of typical NASCAR performance or an uncovered story.
 
-## Numeric vidIQ decision gate — what to look for and what to ignore
+## Numeric vidIQ decision gate — smaller-channel targets
 
 Use the [vidIQ Search Snapshot Cheat Sheet](VIDIQ-SEARCH-SNAPSHOT-CHEAT-SHEET.md) and [vidIQ Validation Do / Don't Checklist](VIDIQ-VALIDATION-DO-DONT-CHECKLIST.md) as the required numeric gate.
 
-### What we want
-- **Competition: Low** is a favorable discovery signal, but it is not proof of an easy win.
-- Review roughly **20–30 search results** and aim to identify **5–10 genuinely Direct** videos.
-- A possible audience signal is **3 Direct videos at 25,000+ views, including at least 1 at 100,000+**, OR **2 credible smaller/mid-sized-channel breakouts at roughly 3x their normal views**.
-- A Direct-sample median of **25,000+** is useful; **50,000+** is stronger.
-- Check upload dates and VPH for recent momentum. Do not invent a universal VPH cutoff; compare relevant videos over a known time window and against their channel's normal pace.
+### The smaller-channel numbers we want
+- **Avg Subscribers: below 100,000.** This is our preferred channel-size profile. Check individual Direct channels too; the displayed average can hide giant channels.
+- **Avg Views: 25,000+**, with **50,000+** as a stronger initial signal, provided the search results are genuinely relevant.
+- **Highest Views: 100,000+**, ideally achieved by a Direct video from a channel with **under 100,000 subscribers**. This is a strong small-channel reach example, not proof that every video will perform similarly.
+- Review roughly **20–30 search results** and aim to identify **5–10 genuinely Direct** videos. Fewer than 3 Direct examples means INSUFFICIENT SAMPLE unless another clear audience signal justifies targeted research.
+- A possible audience signal is **3 Direct videos at 25,000+ views, including at least 1 at 100,000+**, OR **2 credible channels under 100,000 subscribers** with videos reaching roughly **3x their normal views**.
+- A Direct-sample median of **25,000+** is useful; **50,000+** is stronger. Calculate it from individual Direct-video view counts; do not substitute vidIQ's displayed average.
+- **Competition: Low** is favorable, but not an automatic GO. Very low volume means we need stronger evidence from relevant videos, audience discussions, or timely developments.
 
-### What we avoid
-- Do not use Overall Score or Keyword Score as the editorial verdict.
-- Do not use Highest Views, displayed Avg Views, Avg Subscribers, or Avg Age to approve a story.
-- Do not use In Title / In Desc counts as proof of an uncovered angle. **0/60 does not mean nobody has covered it.**
-- Do not mix Adjacent or Irrelevant videos into the Direct sample.
-- Do not turn a Low competition label into an automatic GO.
+### Fields we still ignore as editorial verdicts
+- Do not use Overall Score or Keyword Score to approve or reject a story.
+- Do not use displayed Avg Age; check each video's actual upload date and age.
+- Do not use In Title / In Desc exact-phrase counts as proof of an uncovered angle. **0/60 does not mean nobody covered it.**
 
 ### What ChatGPT must investigate and report
-For every validation, report the Competition label and Volume, the number of reviewed results, Direct / Adjacent / Irrelevant counts, individual Direct-video views, upload ages, and VPH where available. Calculate the Direct median or state **INSUFFICIENT SAMPLE**. Then inspect what competitors actually explain, identify the strongest unanswered question, and list the evidence needed to test it.
+For every validation, report Competition and Volume; displayed Avg Subscribers and Avg Views against the small-channel targets; Highest Views and whether that result's channel is under 100K subscribers; the number of reviewed results; Direct / Adjacent / Irrelevant counts; individual Direct-video views, channel sizes, upload ages, and VPH where available; and the Direct median or INSUFFICIENT SAMPLE.
 
-The numeric view signal only earns permission to continue into story-gap validation. A final GO still requires a distinct TayReese angle, actual competitor-coverage inspection, and a realistic evidence plan. Use **PIVOT**, **STOP**, or **INSUFFICIENT SAMPLE** honestly when those conditions are not met.
+Then inspect what competitors actually explain, identify the strongest unanswered question, and list the evidence needed to test it. The numeric screen only earns permission to continue into story-gap validation. A final GO still requires a distinct TayReese angle, actual competitor-coverage inspection, and a realistic evidence plan. Use PIVOT, STOP, or INSUFFICIENT SAMPLE honestly when those conditions are not met.
