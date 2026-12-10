@@ -1,5 +1,7 @@
 # YouTube Learning Log — Shorts & Long-Form
 
+**Primary channel reference:** [TayReese NASCAR Playbook](NASCAR-PLAYBOOK.md) — use this as the standing guide in every NASCAR planning, scripting, packaging, and analytics conversation.
+
 Use this as the central dated record of lessons that should carry across projects and chats.
 
 ## Current status
