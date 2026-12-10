@@ -146,3 +146,44 @@ Only move to title development when all required boxes are checked:
 - [vidIQ Search Snapshot Cheat Sheet](VIDIQ-SEARCH-SNAPSHOT-CHEAT-SHEET.md) — field-by-field interpretation and worked example.
 - [Competitor Title & Story-Gap Validation SOP](COMPETITOR-TITLE-VALIDATION.md) — research workflow, gap test, time limit, and decision format.
 - [Title, Hook & Script Playbook](TITLE-SCRIPT-PLAYBOOK.md) — title ingredients, hook structure, script rules, and alignment checks.
+
+## H. Numeric target sheet — what we want and what we avoid
+
+Use these numbers as internal screening rules, not guaranteed performance predictions.
+
+| Check | WANT / continue investigating | AVOID / warning |
+|---|---|---|
+| Competition | **Low** is a favorable keyword-tool clue. | Low competition alone is not a GO. Medium / High is not an automatic STOP. |
+| Volume | Any level can be investigated; Very low means we need stronger non-search audience evidence. | Do not reject solely for Very low; do not approve solely for High. |
+| Search sample | Review about **20–30** results and aim for **5–10 Direct** videos. | Fewer than **3 Direct** videos = **INSUFFICIENT SAMPLE** unless another strong audience signal supports targeted research. Never pad with irrelevant results. |
+| Relevant views | **25K+** per relevant example is a useful signal; **100K+** is a high-view signal; **250K+** is a breakout candidate. | Do not count unrelated hits or use one outlier as typical demand. |
+| Relevant median | **25K+** is useful; **50K+** is stronger. | Do not use vidIQ's displayed Avg Views in place of a median from Direct videos. |
+| Channel breakout | Roughly **3x the channel's normal views** is a breakout signal. | Do not judge by raw views or subscriber count alone. |
+| Possible audience GO signal | **3 Direct videos at 25K+ including 1 at 100K+**, OR **2 credible smaller/mid-channel breakouts at ~3x normal**. | This is not a final GO until the story gap and evidence plan pass. |
+| Recent momentum | Verify actual dates and VPH trend across relevant videos. | Do not infer momentum from Last 7 Days count or one unclear VPH spike. |
+
+### Mandatory ignore list
+
+Record these fields if visible, but **do not use them to decide GO / PIVOT / STOP**:
+- Overall Score.
+- Highest Views.
+- Displayed Avg Views.
+- Displayed Avg Subscribers.
+- Displayed Avg Age.
+- In Title and In Desc exact-phrase counts.
+- Keyword Score.
+
+Important distinctions:
+- Use individual upload ages to interpret each video's views, even though the displayed Avg Age is ignored.
+- Use channel-level context to identify a video's performance relative to that channel, even though the displayed Avg Subscribers is ignored.
+- A **0/60** In Title or In Desc result does not prove that the topic is uncovered.
+- Low competition means “investigate the opportunity,” not “approve the angle.”
+
+### What ChatGPT must tell TayReese after reviewing a snapshot
+
+Always provide:
+1. **What looks promising:** Competition, volume context, relevant result count, relevant view signals.
+2. **What to avoid:** Irrelevant results, outliers, misleading averages, unsupported momentum, title-count assumptions.
+3. **What the numbers say:** Direct / Adjacent / Irrelevant counts, individual relevant views, median (or INSUFFICIENT SAMPLE), and channel-relative breakouts.
+4. **What to investigate next:** Specific competitor coverage, alternate search phrases, audience questions, and evidence needed for the strongest possible angle.
+5. **Decision:** GO TO STORY-GAP CHECK / PIVOT / STOP / INSUFFICIENT SAMPLE. Do not jump from a promising keyword snapshot directly to scripting.
