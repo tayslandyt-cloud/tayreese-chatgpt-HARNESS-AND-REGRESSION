@@ -1,0 +1,60 @@
+# Harness & Regression System
+
+A practical guardrail system for TayReese's ChatGPT-assisted work. Its job is to capture recurring mistakes, turn each one into a prevention rule, and check that the mistake does not happen again.
+
+## Core loop
+
+1. **Capture** — record what went wrong in `MISTAKE-LOG.md`.
+2. **Classify** — identify the cause: missing context, skipped research, unsupported claim, wrong format, policy risk, copying, workflow error, or premature conclusion.
+3. **Prevent** — write a simple rule that would have prevented it.
+4. **Test** — add a repeatable check to `REGRESSION-CHECKLIST.md`.
+5. **Verify** — run the check on the next relevant task and record the result.
+6. **Promote** — move recurring or high-risk problems into `KNOWN-FAILURES.md` and the pre-flight checks.
+
+## Files
+
+- `MISTAKE-LOG.md` — dated record of mistakes and their causes.
+- `REGRESSION-CHECKLIST.md` — repeatable tests to run before delivering work.
+- `KNOWN-FAILURES.md` — permanent lessons and rules that must not be violated.
+- `PRE-FLIGHT-CHECKS.md` — checks before starting a task.
+- `FIX-VERIFICATION.md` — evidence that a correction actually worked.
+
+## Operating rules
+
+- Do not invent facts, sources, analytics, URLs, files, or completed actions.
+- Do not guess when the source material or required context is missing; retrieve it or ask one focused question.
+- Preserve the user's established channel identity, audience, pillars, and constraints unless evidence supports a change.
+- Learn structures and mechanisms from competitors; do not copy their scripts, titles, thumbnails, or distinctive expression.
+- Separate verified facts, estimates, assumptions, and recommendations.
+- For current topics, check freshness and newer developments. For evergreen historical topics, verify the historical record and avoid presenting old events as new.
+- Do not call a task complete until the relevant regression checks pass.
+- A failed check must be fixed or clearly disclosed; never silently waive it.
+
+## Mistake entry template
+
+Copy this into `MISTAKE-LOG.md`:
+
+```md
+### [YYYY-MM-DD] Short mistake title
+- **Task/context:**
+- **What happened:**
+- **Expected result:**
+- **Root cause:**
+- **Impact/risk:**
+- **Prevention rule:**
+- **Regression test:**
+- **Status:** Open / Fixed / Verified
+```
+
+## Regression test template
+
+```md
+- [ ] **Test name:** What must be checked?
+  - Pass when:
+  - Fail when:
+  - Evidence/source:
+```
+
+## Definition of done
+
+A task is done only when its deliverable is complete, claims are supported, user constraints are respected, and all applicable regression checks pass.
