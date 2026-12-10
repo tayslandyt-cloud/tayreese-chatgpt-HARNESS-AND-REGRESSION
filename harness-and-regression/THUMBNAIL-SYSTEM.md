@@ -168,3 +168,8 @@ The uploaded master prompt additionally specifies a 16:9 canvas at 1280 × 720. 
 ---
 
 **Permanent rule:** The story changes; the TayReese visual identity stays recognizable. Adapt the psychology to the evidence—never distort the evidence to fit the template.
+
+
+## 12. Reference-by-reference keep/change rules
+
+For detailed rules explaining what to preserve and what to change when adapting the two supplied thumbnail examples to each new video idea, consult [`thumbnail-references/REFERENCE-THUMBNAIL-KEEP-CHANGE-RULES.md`](thumbnail-references/REFERENCE-THUMBNAIL-KEEP-CHANGE-RULES.md). Use that guide before selecting a composition. It explains when to use the one-car/one-portrait Dodge–Kaulig layout, when to use the two-face/central-action dirt-racing layout, and when neither is appropriate.
