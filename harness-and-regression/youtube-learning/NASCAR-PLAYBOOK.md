@@ -18,7 +18,9 @@ Before recommending a new topic, title, script, thumbnail, or channel change:
 6. When a new mistake is confirmed, record what happened, why it mattered, how to prevent it, and how we will check the fix.
 7. When something works repeatedly, record it as a pattern worth preserving—not a guaranteed formula.
 
-## 1. What we want to keep
+## Dedicated title and script standards
+- [Title, Hook & Script Playbook](LONG-FORM/TITLE-SCRIPT-PLAYBOOK.md) — four-part title ingredients, opening-hook structure, script flow, information-gain test, dos/don'ts, and review checklist. Use it for every title and script.
+
 
 ### Story and content strengths observed so far
 - Start with a recognizable NASCAR subject and a meaningful dramatic development.
