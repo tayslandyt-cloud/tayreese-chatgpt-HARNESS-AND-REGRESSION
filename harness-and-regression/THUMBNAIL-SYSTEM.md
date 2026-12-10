@@ -173,3 +173,10 @@ The uploaded master prompt additionally specifies a 16:9 canvas at 1280 × 720. 
 ## 12. Reference-by-reference keep/change rules
 
 For detailed rules explaining what to preserve and what to change when adapting the two supplied thumbnail examples to each new video idea, consult [`thumbnail-references/REFERENCE-THUMBNAIL-KEEP-CHANGE-RULES.md`](thumbnail-references/REFERENCE-THUMBNAIL-KEEP-CHANGE-RULES.md). Use that guide before selecting a composition. It explains when to use the one-car/one-portrait Dodge–Kaulig layout, when to use the two-face/central-action dirt-racing layout, and when neither is appropriate.
+
+
+## 13. Anti-repetition standard
+
+Keep the TayReese brand identity consistent, but do not reuse the same overall layout upload after upload. Compare each new concept with the previous 3–5 thumbnails when available. Vary the composition, subject placement, portrait count, crop, visual clue, and headline construction when the story allows. Do not add faces, arrows, frames, or badges just to fill space. See [`thumbnail-references/REFERENCE-THUMBNAIL-KEEP-CHANGE-RULES.md`](thumbnail-references/REFERENCE-THUMBNAIL-KEEP-CHANGE-RULES.md) for the full keep/avoid list, layout rotation guidance, and variation checklist.
+
+**Brand consistency is not layout repetition:** preserve typography, contrast, palette, and clear hierarchy; redesign the arrangement around each video's unique story.
