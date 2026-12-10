@@ -101,3 +101,67 @@ Proceed with this concept as the lead direction:
 Pillar 4 — Consequence / Reversal.
 
 Keep the TayReese white/yellow type identity and dark motorsports contrast. Preserve the person + car visual hierarchy as a broad format lesson, but continue changing the specific composition from upload to upload.
+
+
+---
+
+## 9. Version 3 — Framed Boxes + Exclusive-Style Badge
+
+**User-selected direction:** The user explicitly liked this framed-box + badge version and asked to make this a documented TayReese template option.
+
+### Final demo structure
+- Left: square/near-square Joey Logano portrait in its own bordered panel.
+- Beneath portrait: compact red badge with white uppercase **EXCLUSIVE** text.
+- Right: large No. 22 featured-car panel inside a bright-yellow frame.
+- Inside/near car panel: optional red directional arrow pointing toward the car.
+- Bottom: oversized white **832 LAPS LED** setup and bright-yellow **STILL NOT ENOUGH** consequence line.
+- Overall: dark textured motorsports background, strong contrast, condensed distressed typography.
+
+### Competitor comparison — what we saw, extracted, kept, and changed
+
+| Element | Competitor reference | TayReese Version 3 | Learning |
+|---|---|---|---|
+| Portrait | Large portrait on left | Separate square portrait box on left | Keep a clear human anchor; make panel geometry our own |
+| Featured car | Large car on right inside yellow rounded frame | Large No. 22 car in independently composed yellow frame | Keep the car as a dominant second focal point; change proportions/crop/geometry |
+| Badge | Red EXCLUSIVE label below portrait | Compact red-and-white EXCLUSIVE badge below portrait | Keep the editorial-label function; use only when factually justified |
+| Pointer | Red arrow toward car | Red arrow toward featured car | Keep optional directional guidance; redraw and reposition for the actual focal point |
+| Headline | Bottom white/yellow question | Bottom white statistic + yellow consequence | Keep high-contrast hierarchy; use original story wording |
+| Background | Dark blurred racing scene | Dark textured racing setting | Keep subdued racing context; create new background imagery |
+| Branding | Kaulig Racing / Dodge logo row | No copied competitor logo row; story-relevant No. 22/Penske visual cues | Use only verified, relevant team/car identity |
+| Composition | Portrait left, framed car right, headline below | Similar broad split concept, new panel proportions, crops, graphic styling, and TayReese type system | Preserve general readability, not exact creative execution |
+
+### What we extracted
+1. A human portrait quickly identifies who the story concerns.
+2. A separate framed car panel makes the vehicle the main subject and easy to recognize.
+3. A small badge can label the editorial angle before the viewer reads the full headline.
+4. A pointer can connect the eye to the featured car, but only if it adds clarity.
+5. A strong lower headline band gives the story a fast, readable payoff.
+
+### What we kept
+- Person + car storytelling, because both matter to this Logano story.
+- Separate portrait and car zones.
+- Strong framed featured-subject treatment.
+- Optional pointer.
+- Compact editorial badge concept.
+- Dark motorsports background.
+- TayReese white setup / yellow punchline hierarchy.
+
+### What we changed
+- New independent panel proportions, crop, spacing, and overall geometry.
+- Original TayReese headline wording: “832 LAPS LED / STILL NOT ENOUGH.”
+- Red badge styling and placement adapted to our own layout.
+- Original artwork rather than a traced competitor image.
+- Story-specific No. 22 car and Logano subject.
+- Controlled graphic accents and a distinct bottom headline treatment.
+
+### Reusable rules from this demo
+- Use the square portrait + large framed car + badge format when the story benefits from both a person and a featured vehicle.
+- Use a bright-yellow frame as an approved option, not an automatic requirement.
+- Use a red-and-white badge only when it adds an honest editorial label.
+- “EXCLUSIVE” is allowed only when the video is genuinely exclusive. For ordinary analysis, use “SEASON BREAKDOWN,” “DRIVER REPORT,” “TECHNICAL ANALYSIS,” or no badge.
+- Use the red arrow only when it clarifies a meaningful focal point.
+- Keep white setup text and yellow punchline as the headline identity.
+- Do not use this same split layout on every upload; rotate composition families and change geometry/crops/placement.
+
+### Production note
+The generated mockup is concept art. Verify the Logano likeness, 2026 No. 22 livery, sponsor marks, and season facts before publication; use authentic/licensed imagery where required.
