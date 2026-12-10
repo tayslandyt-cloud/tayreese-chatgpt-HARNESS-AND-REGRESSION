@@ -40,3 +40,14 @@ One confirmed measurement / review-process mistake and its prevention rule have 
 - **Prevention or action rule:** In future scripts, deliver the central conflict in the opening, pay off the title promise with concrete evidence throughout, make each section add a distinct development, reduce repeated restatement, and make the ending resolve the central question. For performance reviews, inspect the retention curve and first-30-second retention before attributing the 3:49 average view duration to any specific section. Test packaging separately rather than changing the script and thumbnail together.
 - **Regression check:** On the next comparable long-form upload, record impressions and CTR from the same report/filter, first-30-second retention, retention curve, AVD, APV, and traffic sources at a matched elapsed-age checkpoint. Compare against channel same-age benchmarks.
 - **Status:** Open — observations recorded; exact retention bottleneck and packaging cause not yet confirmed.
+
+
+### [2026-12-09] Long-Form — Keep the TayReese thumbnail template; improve execution
+- **Type:** Decision + ongoing experiment
+- **Channel/project:** TayReese NASCAR
+- **What happened or was learned:** Reviewed the Dodge thumbnail alongside the supplied YouTube Studio performance example. The current design has a recognizable large car, strong contrast, consistent colors, readable short wording, and a human portrait. The template is a reasonable repeatable visual identity to continue testing; one thumbnail and roughly 11 long-form uploads are not enough evidence to replace it or declare it proven.
+- **Evidence / source:** User-supplied Dodge thumbnail and YouTube Studio screenshot/analytics discussion. Detailed operating rules: `LONG-FORM/README.md`, section “Thumbnail template — keep, improve, and avoid.”
+- **Sample size and time window (if analytics):** One reviewed TayReese thumbnail; approximately 11 long-form uploads reported by the creator. No controlled thumbnail A/B test or channel-wide thumbnail dataset supplied.
+- **Prevention or action rule:** Keep the template for now. Preserve a dominant recognizable subject, strong contrast, limited colors, short readable text, and a relevant face only when it adds story context. Make the title and thumbnail complementary. Avoid competing focal points, unnecessary clutter, irrelevant portraits, and vague dramatic wording.
+- **Regression check:** Keep the overall template consistent while testing one variable at a time (such as wording or portrait choice). Compare CTR alongside impressions, traffic source, topic, and publication age across a larger sample before making a permanent design change.
+- **Status:** Testing — template retained; execution improvements to be tested across future uploads.
