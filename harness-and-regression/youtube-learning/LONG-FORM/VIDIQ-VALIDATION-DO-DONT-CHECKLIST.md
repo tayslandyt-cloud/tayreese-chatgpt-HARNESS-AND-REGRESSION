@@ -153,29 +153,29 @@ Use these numbers as internal screening rules, not guaranteed performance predic
 
 | Check | WANT / continue investigating | AVOID / warning |
 |---|---|---|
-| Competition | **Low** is a favorable keyword-tool clue. | Low competition alone is not a GO. Medium / High is not an automatic STOP. |
+| Competition | **Low** is a favorable discovery signal. | Low competition alone is not a GO. Medium / High is not an automatic STOP. |
 | Volume | Any level can be investigated; Very low means we need stronger non-search audience evidence. | Do not reject solely for Very low; do not approve solely for High. |
 | Search sample | Review about **20–30** results and aim for **5–10 Direct** videos. | Fewer than **3 Direct** videos = **INSUFFICIENT SAMPLE** unless another strong audience signal supports targeted research. Never pad with irrelevant results. |
-| Relevant views | **25K+** per relevant example is a useful signal; **100K+** is a high-view signal; **250K+** is a breakout candidate. | Do not count unrelated hits or use one outlier as typical demand. |
-| Relevant median | **25K+** is useful; **50K+** is stronger. | Do not use vidIQ's displayed Avg Views in place of a median from Direct videos. |
+| **Highest Views** | Target **100K+ views**, ideally from a Direct video on a channel with **under 100K subscribers**. | Do not count an unrelated outlier or assume the max result represents typical performance. |
+| **Displayed Avg Views** | Target **25K+**; **50K+** is stronger, when the result set is relevant. | Treat it as a screening clue only. Verify individual Direct-video views and calculate our own median. |
+| **Avg Subscribers** | Target **below 100K subscribers**. Prefer Direct examples where the individual channels are also below 100K. | Do not let a few giant channels distort the channel-size profile; inspect individual channels. |
+| Relevant median | **25K+** is useful; **50K+** is stronger. | Do not substitute the displayed Avg Views for the Direct-video median. |
 | Channel breakout | Roughly **3x the channel's normal views** is a breakout signal. | Do not judge by raw views or subscriber count alone. |
-| Possible audience GO signal | **3 Direct videos at 25K+ including 1 at 100K+**, OR **2 credible smaller/mid-channel breakouts at ~3x normal**. | This is not a final GO until the story gap and evidence plan pass. |
+| Possible audience GO signal | **3 Direct videos at 25K+ including 1 at 100K+**, OR **2 credible channels under 100K subscribers breaking out at ~3x normal**. | This is not a final GO until the story gap and evidence plan pass. |
 | Recent momentum | Verify actual dates and VPH trend across relevant videos. | Do not infer momentum from Last 7 Days count or one unclear VPH spike. |
 
-### Mandatory ignore list
+### Fields we still ignore as editorial verdicts
 
-Record these fields if visible, but **do not use them to decide GO / PIVOT / STOP**:
+Record these if visible, but **do not use them to decide GO / PIVOT / STOP**:
 - Overall Score.
-- Highest Views.
-- Displayed Avg Views.
-- Displayed Avg Subscribers.
 - Displayed Avg Age.
 - In Title and In Desc exact-phrase counts.
 - Keyword Score.
 
 Important distinctions:
-- Use individual upload ages to interpret each video's views, even though the displayed Avg Age is ignored.
-- Use channel-level context to identify a video's performance relative to that channel, even though the displayed Avg Subscribers is ignored.
+- Use each Direct video's actual upload age to interpret its views; ignore only the displayed Avg Age.
+- The displayed Avg Subscribers is now a target screen (**below 100K**), but inspect each Direct channel rather than trusting the average alone.
+- The displayed Avg Views is now a target screen (**25K+, ideally 50K+**), but the Direct-video median remains our main comparison statistic.
 - A **0/60** In Title or In Desc result does not prove that the topic is uncovered.
 - Low competition means “investigate the opportunity,” not “approve the angle.”
 
