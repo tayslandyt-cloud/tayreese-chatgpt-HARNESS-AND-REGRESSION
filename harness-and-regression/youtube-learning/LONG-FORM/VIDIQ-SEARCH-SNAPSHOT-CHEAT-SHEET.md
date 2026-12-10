@@ -51,18 +51,18 @@ If a field is not visible, write **not shown**. Do not guess or fill missing val
 - Compare recent VPH with each channel's normal performance when possible.
 - If the graph's scale, period, or underlying set is unclear, label it unclear rather than making a claim.
 
-### Highest Views and Avg Views
-- Highest Views is the ceiling/outlier, not the expected result.
-- Avg Views is usually an arithmetic mean and can be pulled upward by a small number of enormous channels or viral videos.
-- Build our own clean sample of genuinely relevant videos and calculate the **median views**.
-- Record the arithmetic average only as a secondary statistic, with an outlier warning when appropriate.
-- Never use a broad search's average as the average performance of relevant NASCAR explainers unless the sample truly consists of those videos.
+### Highest Views, Avg Views, and Avg Subscribers — smaller-channel targets
+Our target is to find topics already attracting meaningful views from channels with **fewer than 100,000 subscribers**. Use the vidIQ fields as an initial screen, then verify the individual videos.
 
-### Avg Subscribers and Top Channels
-- A large view count on a giant channel may show broad interest, but it is weak evidence that a smaller NASCAR channel can reproduce the result.
-- Prioritize relevant examples from small and mid-sized channels that outperform their normal baseline.
-- For each strong result, compare views with subscriber count, typical channel views, upload age, and VPH.
-- A result with fewer views can be a stronger breakout if it dramatically exceeds that channel's normal performance.
+| vidIQ field | Target number | How to interpret it |
+|---|---:|---|
+| **Highest Views** | **100,000+ views** | Strong signal when the video is genuinely Direct and its channel has **under 100,000 subscribers**. This means a smaller channel has reached at least 100K views on the subject. Check the actual video and its age; don't count an unrelated outlier. |
+| **Avg Views** | **25,000+ views**; **50,000+ is stronger** | A promising search snapshot when the results are relevant and the channel-size profile is below 100K subscribers. This is vidIQ's displayed average, so inspect the result set and calculate our own Direct-video median before treating it as representative. |
+| **Avg Subscribers** | **Below 100,000 subscribers** | This is the preferred smaller-channel profile. Verify the individual Direct channels because a displayed average can hide a mix of tiny channels and very large channels. |
+
+**Our strongest small-channel signal:** Avg Subscribers below **100K**, Avg Views at least **25K** (preferably **50K+**), and at least one genuinely Direct result with **100K+ views** from a channel under **100K subscribers**.
+
+A search snapshot can pass this initial numeric screen and still fail the story test. We must inspect the actual Direct videos, their upload dates, their channels' normal performance, and their VPH. Keep the Direct-video median as the main comparison statistic; use vidIQ's displayed Avg Views as a screening clue, not unquestioned truth.
 
 ### In Title / In Desc
 - 0/60 means none of the 60 displayed results used the exact phrase in that field (as reported by the snapshot).
@@ -224,19 +224,22 @@ Use this section as the quick decision dashboard. These are TayReese's internal 
 
 **Important:** Low competition is a reason to investigate, not a GO threshold. High competition is a reason to investigate the coverage landscape, not an automatic STOP.
 
-### C. The numbers and fields we deliberately do NOT use as the verdict
+### C. Numeric targets and fields we ignore
 
-| vidIQ field | Rule |
+| vidIQ field | TayReese target / rule |
 |---|---|
-| **Overall Score** | Ignore for GO / PIVOT / STOP. Do not let Low / Medium / High decide the story. |
-| **Highest Views** | Do not use as a benchmark. It is one maximum result and may be irrelevant or an outlier. |
-| **Displayed Avg Views** | Do not use as our typical-performance number. Calculate the median from individually checked Direct videos. |
-| **Avg Subscribers** | Do not use the displayed average to judge opportunity. Use each channel's size only as context for its own video's performance. |
+| **Competition** | Prefer **Low** as a discovery signal. It is not an automatic GO. |
+| **Highest Views** | Target **100,000+ views**, ideally on a Direct video from a channel with **under 100,000 subscribers**. Verify relevance and upload age; one outlier alone is not enough. |
+| **Displayed Avg Views** | Target **25,000+ views**; **50,000+** is stronger, provided the result set is relevant and the displayed Avg Subscribers is below 100K. Treat it as an initial screen and verify with individual Direct-video views and our own median. |
+| **Avg Subscribers** | Target **below 100,000 subscribers**. Check individual Direct channels; the displayed average can conceal large-channel outliers. |
+| **Overall Score** | Ignore for GO / PIVOT / STOP. Low / Medium / High does not decide the story. |
 | **Avg Age** | Do not use the displayed average age. Check each Direct video's actual upload date/age to understand cumulative views and current momentum. |
-| **In Title / In Desc** | Do not use exact phrase counts to prove an uncovered topic. **0/60 is not a story gap.** Inspect actual coverage and alternate wording. |
+| **In Title / In Desc** | Exact phrase counts do not prove an uncovered topic. **0/60 is not a story gap.** Inspect actual coverage and alternate wording. |
 | **Keyword Score** | Record only if visible; ignore it as the editorial verdict. |
 
-These fields may be transcribed for completeness, but they must not override the evidence rules above. In particular, ignoring the displayed Avg Age does **not** mean ignoring each video's actual upload date.
+**Smaller-channel sweet spot:** Avg Subscribers **under 100K** + Avg Views **25K+** (ideally **50K+**) + at least one relevant **100K+ Highest Views** example from a channel under 100K subscribers.
+
+These are screening targets, not guarantees. A broad search can contain irrelevant videos or outliers, so classify the results and calculate the median from individually checked Direct videos. The displayed Avg Views is now a useful screening field—not the final benchmark. The displayed Avg Age remains ignored, but each video's actual upload age must still be checked.
 
 ### D. Required investigation note when competition is Low
 
