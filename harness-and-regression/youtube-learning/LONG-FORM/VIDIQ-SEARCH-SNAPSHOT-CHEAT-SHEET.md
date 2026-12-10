@@ -181,3 +181,8 @@ Copy this for every new search snapshot:
 - Never mix unrelated search suggestions or videos into the NASCAR sample.
 - Never claim a median if we have not collected the relevant individual view counts.
 - Never approve a story from metrics alone; validate the actual story gap and evidence.
+
+
+## Required checklist before a validation decision
+
+Before calling any topic promising, complete the [vidIQ Validation Do / Don't Checklist](VIDIQ-VALIDATION-DO-DONT-CHECKLIST.md). It is the mandatory mistake-prevention gate for score misuse, outlier averages, irrelevant results, zero title counts, unsupported VPH claims, and story-gap validation. Do not move to final titles or scripting until its sign-off gate is complete or missing evidence is explicitly marked.
