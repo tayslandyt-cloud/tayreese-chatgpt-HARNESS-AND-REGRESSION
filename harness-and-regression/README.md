@@ -14,6 +14,7 @@ A practical guardrail system for TayReese's ChatGPT-assisted work. Its job is to
 ## Files
 
 - `CHANNEL-DNA.md` — permanent TayReese NASCAR mission, storytelling pillars, hooks, script structure, title and thumbnail standards, originality rules, and approval checks. Consult this before developing channel ideas or scripts.
+- `THUMBNAIL-SYSTEM.md` — permanent thumbnail text, character, outfit, color, composition, authenticity, workflow, and approval pillars. Consult it whenever planning or generating a TayReese thumbnail.
 - `MISTAKE-LOG.md` — dated record of mistakes and their causes.
 - `REGRESSION-CHECKLIST.md` — repeatable tests to run before delivering work.
 - `KNOWN-FAILURES.md` — permanent lessons and rules that must not be violated.
@@ -23,6 +24,7 @@ A practical guardrail system for TayReese's ChatGPT-assisted work. Its job is to
 ## Operating rules
 
 - Treat `CHANNEL-DNA.md` as the authoritative source for TayReese's permanent channel identity. Preserve its mission, pillars, audience promise, and editorial constraints unless the user explicitly changes them.
+- Treat `THUMBNAIL-SYSTEM.md` as the authoritative detailed standard for thumbnail packaging; keep it aligned with `CHANNEL-DNA.md`.
 - Do not invent facts, sources, analytics, URLs, files, or completed actions.
 - Do not guess when the source material or required context is missing; retrieve it or ask one focused question.
 - Learn structures and mechanisms from competitors; do not copy their scripts, titles, thumbnails, or distinctive expression.
