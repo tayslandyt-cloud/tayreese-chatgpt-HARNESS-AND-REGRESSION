@@ -1,5 +1,6 @@
 # YouTube Long-Form — Lessons, Mistakes & Regression Checks
 \n## Quick links
+- [Title, Hook & Script Playbook](TITLE-SCRIPT-PLAYBOOK.md) — title ingredients, hook opening, script structure, dos/don'ts, and review checklist.
 - [TayReese NASCAR Playbook](../NASCAR-PLAYBOOK.md) — channel-wide rules for what to KEEP, IMPROVE, and AVOID across research, titles, scripts, thumbnails, and analytics.
 - [Dedicated Thumbnail Playbook](THUMBNAIL-PLAYBOOK.md) — detailed thumbnail template rules and pre-publish checklist.
 
