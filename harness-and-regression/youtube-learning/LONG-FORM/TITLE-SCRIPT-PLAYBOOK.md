@@ -4,7 +4,7 @@
 
 Use this every time we develop a NASCAR story, title, hook, or long-form script. The goal is to keep what works, improve weak execution, and avoid repeating mistakes. This is a creative guide, not a rigid formula.
 
-See also: [NASCAR Playbook](../NASCAR-PLAYBOOK.md) · [Long-Form Guide](README.md) · [Thumbnail Playbook](THUMBNAIL-PLAYBOOK.md)
+See also: [NASCAR Playbook](../NASCAR-PLAYBOOK.md) · [Long-Form Guide](README.md) · [Thumbnail Playbook](THUMBNAIL-PLAYBOOK.md) · [Competitor Title & Story-Gap Validation SOP](COMPETITOR-TITLE-VALIDATION.md)
 
 ## 1. Title framework: four ingredients
 
@@ -138,7 +138,15 @@ If it adds no new information, evidence, consequence, or emotional understanding
 
 When asked for a complete script, provide the full script directly without scene or segment labels unless requested.
 
-## 8. Living rules
+## 8. Competitor title and story-gap validation
+
+Before finalizing a NASCAR story or generating final TayReese titles, follow the [Competitor Title & Story-Gap Validation SOP](COMPETITOR-TITLE-VALIDATION.md).
+
+**Non-negotiable workflow:** ChatGPT proposes a pillar-aligned story hypothesis and search phrases; TayReese searches YouTube and returns approximately 5–10 relevant competitor titles; we inspect what those videos actually cover, identify one evidence-supported gap, and issue a GO / PIVOT / STOP decision. Competitor titles are validation inputs—not titles to copy or select as our own. Final TayReese titles are written only after validation, from the distinct story angle we can prove.
+
+**Time limit:** Keep validation to a maximum of two hours by default. Do not extend the search loop unless TayReese explicitly approves more research for that story. If no defensible gap is found within the limit, narrow, pivot, or stop rather than continuing indefinitely.
+
+## 9. Living rules
 
 - Don't invent mistakes to fill the AVOID section.
 - Don't turn one video's result into a permanent rule.
