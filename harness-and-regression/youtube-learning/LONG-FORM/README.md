@@ -37,3 +37,38 @@ Do not call a niche dead or a format proven from a few uploads. State the number
 - **Scope limitation:** This is a confirmed mistake in our measurement/review process. The available evidence does not establish that the video topics, titles, thumbnails, scripts, or upload cadence were mistakes.
 
 Every confirmed mistake must become a prevention rule and a repeatable check. Do not invent creative mistakes when analytics do not support them.
+
+
+## Thumbnail template — keep, improve, and avoid
+
+### Current decision (2026-12-09)
+**Keep the current TayReese NASCAR thumbnail template for now. Do not replace the overall template based on one thumbnail or roughly 11 long-form uploads.** The reviewed Dodge example has a useful foundation: a large recognizable car, strong black/red/white/yellow contrast, a human face, readable high-impact wording, and a simple composition. This is a provisional design decision, not proof that the template has already improved CTR.
+
+### Keep doing
+- Keep a recognizable visual identity and repeatable layout so viewers can learn the channel's look.
+- Use one dominant subject that is immediately recognizable at small/mobile size.
+- Preserve strong contrast and a limited, consistent color palette.
+- Keep thumbnail wording short, large, and readable.
+- Use a face when that person is genuinely important to the story and adds emotion or context.
+- Make the thumbnail and title work together: the thumbnail creates a visual curiosity gap; the title supplies complementary context.
+
+### Improve next time
+- Make the specific conflict or consequence clearer in the thumbnail wording; avoid vague drama that does not tell viewers what is at stake.
+- Establish one clear focal point. The car, face, and text should support the same story rather than compete equally.
+- Use a portrait only when the person's identity or role matters to the story; choose a relevant person, not just a recognizable face.
+- Check the thumbnail at phone-size before publishing.
+- Ensure the title and thumbnail add information rather than repeating the same question in two formats.
+
+### Avoid
+- Do not abandon the template after one low-CTR upload or a small sample.
+- Do not add more faces, objects, outlines, effects, or words just to make a thumbnail louder.
+- Do not let a secondary portrait compete with the main subject.
+- Do not use a dramatic phrase that is disconnected from the actual story or evidence.
+- Do not conclude that the template caused a video's performance from CTR alone; topic demand, audience, impressions source, title, and thumbnail all affect the result.
+
+### How we will evaluate it
+- Keep the template consistent while testing specific variables one at a time (for example, wording or portrait choice).
+- Compare CTR only alongside impressions, traffic source, topic, and publication age; compare similar videos where possible.
+- Track results across a larger set of uploads before making a permanent design change. Around 11 long-form uploads is too small a sample to declare the template proven or failed.
+- Record each test and its result in the learning log. Do not change the whole visual system and several packaging variables simultaneously.
+- **Status:** Keep template; improve execution; continue testing. This is a provisional decision, not a claim of proven performance.
