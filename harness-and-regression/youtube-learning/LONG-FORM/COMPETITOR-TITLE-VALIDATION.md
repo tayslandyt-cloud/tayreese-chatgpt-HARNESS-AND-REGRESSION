@@ -125,3 +125,46 @@ Before approving any future NASCAR story, confirm:
 - [ ] Final TayReese titles were written from the validated story angle.
 - [ ] Title promise, hook, script, and thumbnail can all deliver the same story.
 
+
+## vidIQ validation rules — ignore Overall Score
+
+**Do not use vidIQ's Overall Score, Keyword Score, or color label as the GO / STOP decision.** These can be recorded as background, but they are not our content-opportunity verdict. A low score does not automatically kill a story, and a high score does not automatically approve one.
+
+### What to evaluate instead
+
+For each search term, record:
+- Search volume and competition as context only; very low volume is a warning about direct search demand, not proof that the story cannot work through Browse or Suggested.
+- The number of genuinely relevant results among the first 20–30 results reviewed.
+- Views and video age for each relevant result.
+- Channel subscriber count, so views can be judged relative to channel size.
+- Views per hour (VPH), especially for recent uploads; compare with that channel's normal performance when possible.
+- Whether the video is a direct match, an adjacent topic, or unrelated. Exclude unrelated results from the performance benchmark.
+- Whether the video is a breakout for its channel (roughly 3x or more its normal views, or clearly above its subscriber count), rather than relying on raw views alone.
+
+### TayReese working view benchmarks
+
+These are **screening guidelines, not guarantees or universal YouTube laws**. Apply them to the relevant comparison set, not every result returned by the keyword search.
+
+- **High-view result:** 100,000+ views on a genuinely relevant video.
+- **Breakout result:** 250,000+ relevant views, or approximately 3x the channel's normal view level. A smaller channel reaching this level is especially useful evidence.
+- **Healthy comparison-set median:** Aim for at least 25,000 views across the relevant videos. A median of 50,000+ is a stronger signal.
+- **Minimum signal for a possible GO:** At least 3 genuinely relevant videos with 25,000+ views, including at least 1 with 100,000+ views; OR 2 clear breakout examples from smaller/mid-sized channels. The videos must actually address the same audience question or a close adjacent question.
+- **Weak signal:** Fewer than 3 relevant videos reaching 25,000 views, no meaningful breakout, and no recent evidence of audience interest. This normally means PIVOT or STOP—not automatic rejection if timely news, comments, or another strong audience signal exists.
+
+### How to calculate the benchmark correctly
+
+- Use the **median views** of the relevant videos as the main average-performance check. Do not let one 20M-view outlier distort the picture.
+- You may report the arithmetic average too, but label it clearly and explain when a mega-hit skews it.
+- Never mix unrelated videos, kids' content, full-race replays, generic motorsport videos, or huge general-interest explainers into the NASCAR comparison set just to inflate the average.
+- Separate direct competitors from adjacent-interest videos. Adjacent videos can prove interest in a broader theme, but they do not prove demand for our exact angle.
+- Account for age: 100K views over eight years is not the same signal as 100K views in eight days. Use VPH or views per day when available.
+- Compare views with subscriber count and the channel's usual performance. A 30K-view video on a 5K-subscriber channel may be a stronger opportunity signal than a 300K-view video on a 20M-subscriber channel.
+- If vidIQ only supplies a search-results snapshot and not enough comparable data, say **“insufficient sample”**. Do not invent a median or call the keyword validated.
+
+### Decision rule
+
+The view benchmarks establish whether there is a plausible audience signal; they do **not** establish originality. A GO still requires a distinct story gap, actual competitor-content inspection, and an evidence plan. A strong view count cannot rescue a copied or unsupported story. A weak keyword score cannot veto a story with strong adjacent demand, timely relevance, and a defensible original angle.
+
+### Example interpretation
+
+If a keyword has a low Overall Score, very low search volume, and a 2.1M arithmetic average driven by giant channels, do not call it a strong keyword. Inspect the relevant results, calculate the relevant-video median, check smaller-channel breakouts and recent VPH, then decide whether the evidence supports GO, PIVOT, or STOP.
