@@ -257,3 +257,8 @@ Every new thumbnail brief must include:
 - **Why this layout wins:** Explain why this arrangement best communicates the new story.
 
 **Final rule:** Be consistent in brand identity, not repetitive in layout. The audience should recognize the creator—not predict the exact arrangement before the next thumbnail appears.
+
+
+## Thumbnail idea generation workflow
+
+Use [`THUMBNAIL-IDEA-WORKFLOW.md`](THUMBNAIL-IDEA-WORKFLOW.md) before selecting a layout. It defines how to find the story's visual hook, generate three distinct concepts, write thumbnail text, select characters and clues, score the concepts, and complete the keep/change/anti-repeat review.
