@@ -318,3 +318,58 @@ For every competitor-reference adaptation, record:
 - The thumbnail must complement the title and accurately represent the finished video.
 
 **Permanent rule:** Keep the TayReese identity. Change the specific visual story. Learn the competitor's broad format without copying its distinctive artwork or repeating our own layout.
+
+
+---
+
+## 11. Approved composition addition: Framed Boxes + Editorial Badge
+
+**Added:** 2026-12-10, following the Joey Logano 832 Laps Led Version 3 demo.
+
+TayReese now has an approved **portrait box + featured-car box + editorial badge** composition option.
+
+### What we extracted from the Kaulig Racing / Dodge reference
+- A distinct portrait panel for the relevant person.
+- A large featured-car image isolated inside a strong frame.
+- A compact badge that labels the story.
+- A pointer that can guide attention toward the car.
+- A bold lower headline with white setup text and yellow emphasis.
+- A dark racing environment that separates the key elements.
+
+### What we kept
+- The useful person-plus-car story structure.
+- Clear separation between portrait and featured subject.
+- The visual hierarchy: person, car, badge, headline.
+- Strong contrast and quick readability.
+- The idea of a small editorial label when it adds context.
+
+### What we changed for TayReese
+- Rebuilt the panel layout and proportions as an original composition rather than tracing the reference.
+- Used a square/near-square portrait box on the left and a large framed car panel on the right.
+- Used a TayReese bright-yellow frame treatment for the featured-car panel.
+- Used a compact red badge with white type beneath the portrait.
+- Retained white setup text and bright-yellow punchline in a bold lower headline area.
+- Used an optional red pointer only when it directs attention to a meaningful focal point.
+- Removed competitor branding and replaced it with story-relevant, accurate subject identity.
+- Changed headline wording to fit the video's own consequence/reversal angle.
+
+### Approved demo wording and text pillar
+- Badge in the demo: **EXCLUSIVE** (use only if the content is genuinely exclusive).
+- White setup: **832 LAPS LED**.
+- Yellow punchline: **STILL NOT ENOUGH**.
+- Text pillar: **Pillar 4 — Consequence / Reversal**.
+
+**Badge truth rule:** “EXCLUSIVE” is not a decorative synonym for “important.” If the video is not genuinely exclusive, use an accurate label such as “SEASON BREAKDOWN,” “DRIVER REPORT,” or “TECHNICAL ANALYSIS,” or omit the badge.
+
+### TayReese color application
+- Black/charcoal: background and contrast foundation.
+- White: setup text and clarity.
+- Bright yellow: primary headline emphasis and optional featured-car frame.
+- Red: optional badge/pointer accent, controlled and purposeful.
+- Orange: restrained channel-brand accent only; do not replace yellow headline emphasis with orange.
+
+### Anti-repetition rule
+This is one approved composition family, not the new universal template. Rotate with car-only hero, action-led, technical close-up, multi-subject comparison, and other story-appropriate layouts. When using the framed-box format repeatedly, change the crop, panel proportions, portrait placement, badge position/style, pointer use, text-band geometry, and background while retaining the TayReese white/yellow identity.
+
+### Production accuracy
+AI mockups are concept art. Before publishing, verify the driver's likeness, car number, livery, sponsors, team marks, and any badge claim against reliable source material and use properly licensed/authentic imagery as required.
