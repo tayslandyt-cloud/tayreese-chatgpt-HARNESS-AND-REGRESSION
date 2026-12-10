@@ -1,6 +1,7 @@
 # YouTube Long-Form — Lessons, Mistakes & Regression Checks
 \n## Quick links
-- [Dedicated Thumbnail Playbook](THUMBNAIL-PLAYBOOK.md) — current template decision, KEEP / IMPROVE / AVOID rules, pre-publish checklist, testing method, and reusable review prompt.
+- [TayReese NASCAR Playbook](../NASCAR-PLAYBOOK.md) — channel-wide rules for what to KEEP, IMPROVE, and AVOID across research, titles, scripts, thumbnails, and analytics.
+- [Dedicated Thumbnail Playbook](THUMBNAIL-PLAYBOOK.md) — detailed thumbnail template rules and pre-publish checklist.
 
 
 Use this guide for every long-form topic, title, research brief, script, thumbnail concept, production plan, and analytics review.
