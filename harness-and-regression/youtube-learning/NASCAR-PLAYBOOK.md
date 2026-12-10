@@ -219,3 +219,10 @@ This is a living playbook:
 - Update the relevant detailed record and the central Learning Log when a reusable lesson is added.
 - Retire or revise a rule when stronger evidence contradicts it; preserve the history of why it changed.
 - In every future TayReese NASCAR conversation, use this playbook as the default operating reference.
+
+
+### vidIQ keyword and competitor validation — ignore Overall Score
+
+Do not approve or reject a NASCAR story based on vidIQ Overall Score, Keyword Score, or its Low/Medium/High label. Use the actual relevant video sample instead. The [Competitor Title & Story-Gap Validation SOP](LONG-FORM/COMPETITOR-TITLE-VALIDATION.md) defines the view thresholds, median calculation, breakout checks, and GO / PIVOT / STOP rules.
+
+Quick reference: treat 100K+ relevant views as a high-view result; 250K+ views or roughly 3x a channel's normal views as a breakout; and 25K+ median views across relevant examples as an initial audience signal (50K+ is stronger). Prefer at least three relevant videos at 25K+ including one at 100K+, or two breakout examples from smaller/mid-sized channels. These are screening guidelines, not guarantees. Exclude unrelated results, check video age and VPH, and compare views with channel size. Never let one giant-channel hit inflate the average. A view signal does not prove originality; the actual story gap and evidence plan are still mandatory.
