@@ -187,6 +187,18 @@ Use the [vidIQ Search Snapshot Cheat Sheet](VIDIQ-SEARCH-SNAPSHOT-CHEAT-SHEET.md
 - A Direct-sample median of **25,000+** is useful; **50,000+** is stronger. Calculate it from individual Direct-video view counts; do not substitute vidIQ's displayed average.
 - **Competition: Low** is favorable, but not an automatic GO. Very low volume means we need stronger evidence from relevant videos, audience discussions, or timely developments.
 
+### AVOID thresholds — strict small-channel screen
+
+| Metric | WANT / PASS | AVOID |
+|---|---:|---:|
+| Highest Views | **100K+ views** | **Under 100K views** |
+| Avg Views | **25K+ views** (50K+ stronger) | **Under 25K views** |
+| Avg Subscribers | **Under 100K subscribers** | **100K or more** |
+
+If **any one** of these three metrics falls on the AVOID side, label the snapshot **AVOID / DOES NOT MEET SMALL-CHANNEL TARGET**. Do not advance it as a passing small-channel opportunity. If a value is missing, report NOT SHOWN rather than assuming it passes. A failed snapshot may be retained separately only when individual Direct results show a documented breakout from a channel under 100K subscribers that is obscured by the aggregate metrics.
+
+This is a strict filter for the channel profile and view levels TayReese wants to target; it does not prove that the subject has no audience. Verify the individual Direct videos and the actual story gap before a final editorial decision.
+
 ### Fields we still ignore as editorial verdicts
 - Do not use Overall Score or Keyword Score to approve or reject a story.
 - Do not use displayed Avg Age; check each video's actual upload date and age.
