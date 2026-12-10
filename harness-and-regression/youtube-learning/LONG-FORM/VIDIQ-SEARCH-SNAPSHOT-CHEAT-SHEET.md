@@ -186,3 +186,68 @@ Copy this for every new search snapshot:
 ## Required checklist before a validation decision
 
 Before calling any topic promising, complete the [vidIQ Validation Do / Don't Checklist](VIDIQ-VALIDATION-DO-DONT-CHECKLIST.md). It is the mandatory mistake-prevention gate for score misuse, outlier averages, irrelevant results, zero title counts, unsupported VPH claims, and story-gap validation. Do not move to final titles or scripting until its sign-off gate is complete or missing evidence is explicitly marked.
+
+## 8. Numeric decision guide — what we want vs. what we avoid
+
+Use this section as the quick decision dashboard. These are TayReese's internal screening rules, not YouTube guarantees. The numbers are designed to tell us what to investigate next; they do not replace checking the actual videos.
+
+### A. The fields that matter most — and how to read them
+
+| Field | What we want to see | Warning / what to avoid | What to investigate next |
+|---|---|---|---|
+| **Competition** | vidIQ labels the phrase **Low**. Treat this as a favorable discovery signal. | Do not call it an easy win or approve a story from Low competition alone. **Medium / High** is not an automatic STOP. | Search alternate wording and inspect the actual Direct videos. If competition is High, identify what existing videos already explain and whether a specific evidence-backed gap remains. |
+| **Volume** | Any level can be investigated. Low / Medium / High can support search interest; very low can still lead to a Browse/Suggested story. | Do not reject a good documentary angle only because volume is Very low. Do not treat High volume as proof that the exact angle is wanted. | Test 2–4 natural phrasings of the same viewer question. Check whether the results represent NASCAR fans and the same intent. For Very low volume, look harder at relevant video performance, comments, Reddit, and timely developments. |
+| **Direct relevant videos** | Aim to inspect **5–10 Direct videos** when the search returns enough. Review roughly the first **20–30 results** and classify each. | Fewer than **3 Direct videos** means the search sample is too thin for a reliable comparison. Do not pad it with unrelated results. | Broaden the wording, search the underlying mechanism/team/driver, and inspect adjacent topics separately. If still fewer than 3 Direct examples, report **INSUFFICIENT SAMPLE**. |
+| **Individual video views** | A relevant video at **100,000+** is a high-view signal. **250,000+** is a strong breakout candidate. | Do not use a giant unrelated result or one viral outlier to claim demand for our angle. | Check each video's actual subject, upload date, channel's normal performance, and VPH. |
+| **Relevant-sample median** | **25,000+** is a useful comparison-set median; **50,000+** is stronger. Calculate from individual Direct-video views only. | Do not substitute vidIQ's displayed Avg Views or a broad mixed-result average. | Collect individual view counts, sort them, and calculate the median. If the Direct sample is too small, mark the median **INSUFFICIENT SAMPLE**. |
+| **Channel-relative breakout** | A video reaching roughly **3x the channel's normal views** is a breakout signal, even if its raw view count is below 250,000. | Do not judge a video only by the channel's subscriber count or compare a small channel with a giant channel as if they had the same baseline. | Compare with several recent, similar uploads from that same channel. Record the comparison and explain why it is a breakout. |
+| **Recent activity / VPH** | Multiple relevant examples with current activity or sustained VPH can strengthen the case. | Do not claim momentum from one spike, an unclear graph, or the Last 7 Days count without checking the actual videos. | Verify upload dates, the graph's time window and scale, and which relevant videos are driving the signal. Compare VPH with the channel's normal pace when possible. |
+| **Story gap and evidence** | One precise unanswered question, supported by facts/sources we can realistically obtain. | Do not greenlight because the keyword is Low competition or because view counts are high. | Inspect competitor videos/transcripts and reporting. Identify the mechanism, contradiction, consequence, or evidence they have not adequately addressed. |
+
+### B. GO / PIVOT / STOP numerical screening
+
+**Possible GO audience signal — continue to story-gap verification, not straight to scripting:**
+- At least **3 Direct videos** have **25,000+ views**, including at least **1 Direct video at 100,000+**; OR
+- At least **2 smaller/mid-sized-channel videos** are credible breakouts at roughly **3x their own normal views**; AND
+- The videos genuinely address the same audience question or mechanism.
+- Prefer **5–10 Direct videos** for a more stable comparison. If only 3–4 exist, label the sample small and explain the limitation.
+- A final GO still requires an original, evidence-backed story gap and a realistic evidence plan.
+
+**PIVOT / investigate a different angle:**
+- There are relevant videos, but the median is below **25,000**, the strong examples do not match our exact viewer intent, or competitors already explain the obvious angle.
+- Search a narrower mechanism, team, driver, decision, technical constraint, or consequence. Do not merely rewrite the same topic.
+
+**STOP or park the topic:**
+- Fewer than **3 Direct examples** remain after trying sensible alternate searches, and there is no meaningful breakout, timely development, comment/Reddit signal, or other audience evidence; OR
+- No distinct story gap can be supported with obtainable evidence.
+- If the data is simply too thin, use **INSUFFICIENT SAMPLE** rather than pretending the topic has failed.
+
+**Important:** Low competition is a reason to investigate, not a GO threshold. High competition is a reason to investigate the coverage landscape, not an automatic STOP.
+
+### C. The numbers and fields we deliberately do NOT use as the verdict
+
+| vidIQ field | Rule |
+|---|---|
+| **Overall Score** | Ignore for GO / PIVOT / STOP. Do not let Low / Medium / High decide the story. |
+| **Highest Views** | Do not use as a benchmark. It is one maximum result and may be irrelevant or an outlier. |
+| **Displayed Avg Views** | Do not use as our typical-performance number. Calculate the median from individually checked Direct videos. |
+| **Avg Subscribers** | Do not use the displayed average to judge opportunity. Use each channel's size only as context for its own video's performance. |
+| **Avg Age** | Do not use the displayed average age. Check each Direct video's actual upload date/age to understand cumulative views and current momentum. |
+| **In Title / In Desc** | Do not use exact phrase counts to prove an uncovered topic. **0/60 is not a story gap.** Inspect actual coverage and alternate wording. |
+| **Keyword Score** | Record only if visible; ignore it as the editorial verdict. |
+
+These fields may be transcribed for completeness, but they must not override the evidence rules above. In particular, ignoring the displayed Avg Age does **not** mean ignoring each video's actual upload date.
+
+### D. Required investigation note when competition is Low
+
+Whenever vidIQ shows **Competition: Low**, ChatGPT must report:
+1. The exact search phrase and the displayed Competition label/value.
+2. Whether Volume is Very low / Low / Medium / High.
+3. How many results were reviewed and how many were Direct, Adjacent, and Irrelevant.
+4. The individual Direct-video view counts, channel names, upload ages, and VPH where available.
+5. Whether the Direct sample meets the **3 videos at 25K+ including 1 at 100K+**, or **2 channel-relative breakouts at roughly 3x normal** signal.
+6. The relevant-video median, or **INSUFFICIENT SAMPLE**.
+7. What competitors actually explain and the one strongest gap worth investigating.
+8. The evidence needed to prove or disprove that gap.
+
+Do not report “Low competition = good angle.” Report whether low competition is accompanied by real audience evidence and a defensible story gap.
