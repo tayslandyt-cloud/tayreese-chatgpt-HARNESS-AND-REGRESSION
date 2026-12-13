@@ -156,3 +156,55 @@ Next evidence needed:
 5. What is the next batch's focus?
 
 **Golden rule:** Record the evidence. Preserve what works. Correct what fails. Never repeat a mistake without checking the log.
+
+
+## G. 2026-12-13 — HIGH-DEMAND TOPIC DISCOVERY & OUTLIER QUALIFICATION RULES
+
+**Status:** Adopted as the channel's research operating standard. Applies to future topic discovery, title assignment, story-gap analysis, and pre-script approval.
+
+### G1. Channel identity gate
+- Retrieve the latest TennisVerSee identity, pillars, approved ideas, upload history, working systems, and regression rules before researching.
+- Preserve the four established pillars: Rivalries & Power Shifts; Drama, Conflict & Controversy; Rise, Fall & Redemption; Shocking & Untold Stories.
+- Do not import another channel's niche, audience, pillars, or visual identity.
+- If the current identity cannot be accessed, disclose that and pause channel-specific recommendations.
+
+### G2. Strict competitor qualification
+- A qualifying long-form competitor example must have **at least 1,000,000 views**.
+- Its channel must average **strictly more than 50,000 views per eligible video**. Exactly 50,000 does not qualify.
+- Estimate the channel average from a documented sample, preferably the latest 20–30 eligible long-form uploads; exclude Shorts and separately disclose livestreams or unusual formats.
+- Report sample size, included formats, calculation method, video age, channel URL, video URL, view count, publication date, and research date.
+- Prefer channels with multiple relevant outliers. Compare each example with the channel's normal performance; do not treat raw views alone as proof of an outlier.
+- Never lower these thresholds to fill a report. If qualifying examples are unavailable, mark competitor validation **INSUFFICIENT** and do not claim the strict demand gate passed.
+
+### G3. Demand and keyword evidence
+- Use vidIQ research for topic ideas, YouTube search, keyword demand/competition, outliers, trending videos, channel discovery, stats, and title scoring where available.
+- Keep keyword demand, video performance, historical velocity, title-tool scores, and our forecasts clearly separated.
+- A high-demand keyword is not automatically a strong story. Keep a relevant core keyword but change the central question, mechanism, evidence, and viewer payoff.
+- Do not claim a keyword is highly searched or low-supply without returned, dated evidence and a defined market/window.
+
+### G4. Story-gap and information-gain gate
+For every finalist, document existing coverage, what is missing, the unanswered audience question, evidence for the gap, new verifiable information, story mechanism, viewer payoff, and overlap with TennisVerSee uploads and approved ideas.
+- Audience comments are evidence of expressed questions only; do not generalize beyond the sampled comments.
+- Rare information must also be relevant and valuable, not merely obscure.
+- Reject title-only novelty, superficial rewrites, manufactured gaps, unsupported speculation, and stories without enough credible material.
+- No full script until the Information Difference Report passes.
+
+### G5. Packaging and video plan
+For each approved opportunity, identify the exact channel pillar and sub-pillar, core keyword and its title position, title formula, story mechanism, viewer motivation/emotion, hook type, original opening direction, evergreen/trend/hybrid classification, title-angle lifespan, story-supported duration, and thumbnail blueprint using the established bright-green border and appropriate red accents.
+- Title and thumbnail must complement rather than duplicate each other.
+- Title/thumbnail scores are directional tools, not predicted CTR or guaranteed performance.
+
+### G6. Forecast discipline
+- Report measured competitor results separately from vidIQ estimates and analytical forecasts.
+- Provide conservative, working, and breakout scenarios only when there is enough comparable channel evidence; otherwise label them broad scenarios or insufficient data.
+- Do not promise views, impressions, CTR, virality, or recommendation outcomes.
+- Do not imply that topic overlap itself causes algorithmic suppression.
+
+### G7. Mandatory final approval gate
+A topic is approved only when channel fit, qualifying outlier evidence, competitor channel-average qualification, keyword evidence, a distinct central question, a real story gap, meaningful information gain, credible sources, sufficient story depth, and an accurate title promise are all supported.
+If a mandatory element is missing, mark it **UNVERIFIED** or **INSUFFICIENT**; do not silently pass it.
+
+### G8. Research advantage
+Classify the work as easily replicated, moderately differentiated, research-intensive, or strong original-research advantage. Explain the evidence and effort required. Never claim exclusivity or secret information without proof.
+
+**Operating rule:** KEEP THE RELEVANT KEYWORD. VALIDATE DEMAND. CHANGE THE QUESTION. FIND THE GAP. ADD VERIFIED INFORMATION. DELIVER A DISTINCT PAYOFF. FACT-CHECK BEFORE SCRIPTING.
