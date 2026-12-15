@@ -6,6 +6,7 @@ This is the home for DefenseDecoded channel systems, research records, and repea
 
 - [Competitor Research](COMPETITOR-RESEARCH/README.md) — competitor winning ingredients and flop analysis.
 - [Winning Outlier Ingredients](COMPETITOR-RESEARCH/03-WINNING-OUTLIER-INGREDIENTS/README.md) — diagnose our own outlier uploads and record the factors that made them outperform.
+- [Thumbnail Ideas](THUMBNAIL-IDEAS/README.md) — universal, beginner-friendly thumbnail idea rules designed to work across any niche and channel.
 
 ## DefenseDecoded research rules
 
@@ -18,7 +19,7 @@ This is the home for DefenseDecoded channel systems, research records, and repea
 7. **Turn each diagnosis into a test.** Record one or two specific lessons to test again. Do not change everything at once.
 8. **Keep records honest.** Save the upload date, measurement age, views, impressions, CTR, traffic sources, average view duration, retention, and subscriber impact when available. Mark missing metrics as unavailable.
 9. **Avoid premature conclusions.** Early velocity can change. Recheck the video at consistent checkpoints (for example, 24 hours, 48 hours, 7 days, and 28 days).
-10. **Keep factual standards.** Verify military and geopolitical claims with reliable sources. Clearly label simulations, hypothetical scenarios, and unconfirmed claims.
+10. **Keep factual standards.** Verify claims relevant to the channel's subject with reliable sources. Clearly label simulations, hypothetical scenarios, and unconfirmed claims.
 
 ## Diagnosis labels
 
