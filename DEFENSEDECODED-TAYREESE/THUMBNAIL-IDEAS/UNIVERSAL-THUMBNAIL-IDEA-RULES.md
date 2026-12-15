@@ -59,6 +59,7 @@ The user brings the title. ChatGPT brings the visual strategy and a ready-to-use
 - **Title-thumbnail teamwork:** the title and thumbnail should support one promise. The thumbnail can add emotion, evidence, or a visual question instead of repeating the title.
 - **Relevant visual emphasis:** use a circle, arrow, highlight, crop, or close-up only when it directs attention to something important.
 - **Repeatable winning patterns:** reuse a layout or principle when it fits the channel and there is evidence it works. Change the central subject or story-specific details.
+- **Story-matched dramatic effects:** explosions, fire, smoke, debris, or other high-impact effects may be used when the actual story supports them and they strengthen the focal point. ChatGPT chooses whether the effect should be prominent, subtle, or omitted for each title.
 
 ## 4. AVOID — things we do not add by default
 
@@ -68,7 +69,9 @@ The user brings the title. ChatGPT brings the visual strategy and a ready-to-use
 - **Do not add clutter.** Avoid too many subjects, labels, icons, arrows, circles, badges, effects, or separate scenes.
 - **Do not use decorative arrows or circles.** If the focal point is already obvious, leave them out.
 - **Do not add irrelevant drama.** Avoid random explosions, shocked faces, luxury objects, money, or other visuals that do not belong to the story.
-- **Do not use misleading visuals or claims.** Do not imply an event, result, quote, reaction, or product feature that the video does not support.
+- **Do not force explosions into every thumbnail.** A quiet intelligence, stealth, radar, submarine, logistics, or technology story may be more compelling without a blast.
+- **Do not use explosions to imply an attack, strike, destruction, or casualty event that the video does not document.** Dramatic visuals must not misrepresent the story.
+- **Do not mislead with visuals or claims.** Do not imply an event, result, quote, reaction, or product feature that the video does not support.
 - **Do not create fake urgency.** Avoid fake timestamps, false “live” labels, or “breaking” language when it is not accurate.
 - **Do not overload the text.** Avoid long sentences, tiny words, and text that simply repeats the title.
 - **Do not make the main subject too small.** Check that the image remains understandable at mobile size.
@@ -86,8 +89,9 @@ For every new video title:
 5. **Build the composition:** Make the main subject large and clear. Use a relevant background and leave out distractions.
 6. **Decide on text:** Add 2–4 words only if they make the idea clearer or more compelling. No text is also a valid choice.
 7. **Match the channel:** Use the channel's own visual identity and borrow only suitable, proven principles from competitors.
-8. **Check the title:** Make sure the title and thumbnail work together without repeating each other.
-9. **Remove extras:** Delete every element that does not improve clarity, curiosity, or emotional impact.
+8. **Choose effects deliberately:** Decide whether an explosion, fire, smoke, or other dramatic effect is genuinely supported by the story and improves the thumbnail. ChatGPT makes this decision for each concept; do not apply effects as a fixed formula.
+9. **Check the title:** Make sure the title and thumbnail work together without repeating each other.
+10. **Remove extras:** Delete every element that does not improve clarity, curiosity, or emotional impact.
 
 ## 6. What ChatGPT must deliver for each thumbnail request
 
