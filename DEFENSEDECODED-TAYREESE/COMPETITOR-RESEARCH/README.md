@@ -4,7 +4,7 @@ This folder stores repeatable competitor research and performance diagnoses for 
 
 ## Research sections
 
-- [01 — Winning Ingredients](01-WINNING-INGREDIENTS/README.md): patterns extracted from competitors' stronger uploads.
+- [01 — Winning Ingredients](01-WINNING-INGREDIENTS/README.md): patterns extracted from competitors' stronger uploads, including [Navy Clash — Winning Thumbnail Ingredients](01-WINNING-INGREDIENTS/Navy-Clash-Winning-Thumbnail-Ingredients.md).
 - [02 — Flop Analysis](02-FLOP-ANALYSIS/README.md): lessons from competitor uploads that underperform their channel baseline.
 - [03 — Winning Outlier Ingredients](03-WINNING-OUTLIER-INGREDIENTS/README.md): diagnose our own outlier uploads and record what likely drove the result.
 
