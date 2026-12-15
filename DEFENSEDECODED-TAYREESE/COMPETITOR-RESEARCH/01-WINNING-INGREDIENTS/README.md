@@ -21,6 +21,23 @@
 
 **Core extraction:** sell the scale and intensity of the military situation visually, while keeping the focal point and wording easy to read.
 
+### Explosion ingredient — use selectively, not automatically
+
+The DefenseDecoded F-22 thumbnail demo established that a large, story-relevant explosion can add a strong visual hook behind the aircraft while preserving the main subject and established headline layout.
+
+**What to take from the demo:**
+- Use a large explosion when the story genuinely involves a strike, blast, attack, destruction, or a clearly supported explosive event.
+- Place the explosion in the background or supporting plane so the main aircraft, ship, vehicle, or other story subject remains dominant.
+- Use fire, smoke, and contrast to add depth and urgency—not to turn the image into visual noise.
+- Keep the established DefenseDecoded headline treatment and composition readable.
+- Keep the explosion visually plausible and consistent with what the video actually documents.
+
+**ChatGPT decides for every title:** whether an explosion strengthens the story, should be subtle, should be a major background element, or should be left out entirely. The user does not need to request an explosion each time.
+
+**Do not force it:** a radar, stealth, submarine, intelligence, logistics, diplomacy, or technology story may be stronger without an explosion. Never invent a strike or imply a specific attack happened when the source material does not support it.
+
+**Evidence note:** the demo shows a promising creative direction, not proof that explosions independently increase CTR. Treat this as a design option to test, then evaluate actual impressions and CTR.
+
 ## 2. Winning title ingredients
 
 1. **Recognizable subject and conflict keywords:** Iran, U.S. Navy, U.S. military, F-22 Raptors, aircraft carriers, missiles.
@@ -67,6 +84,7 @@ Use the structure as a diagnostic, not as a fill-in-the-blank copying formula. T
 | Short, bold thumbnail wording | Keep our own readable visual system and original wording. |
 | Large military visual anchor | Choose the aircraft, ship, base, or system central to the story. |
 | Curiosity gap | Open a real question and resolve it accurately in the video. |
+| Dramatic explosion or fire | Use only when the documented story supports it and it improves the composition; ChatGPT chooses case by case. |
 
 ## 6. What NOT to copy
 
@@ -74,6 +92,7 @@ Use the structure as a diagnostic, not as a fill-in-the-blank copying formula. T
 - Do not assume a dramatic thumbnail caused views without CTR and impression data.
 - Do not treat hypothetical war scenarios as verified events; substantiate claims and label simulations clearly.
 - Do not force every topic into explosions or destruction if the real story is strategy, intelligence, logistics, or deterrence.
+- Do not add explosions merely to make a thumbnail look more exciting; they must support the story promise.
 
 ---
 
