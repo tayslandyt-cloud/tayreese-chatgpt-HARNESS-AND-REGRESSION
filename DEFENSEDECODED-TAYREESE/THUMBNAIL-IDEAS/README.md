@@ -6,15 +6,22 @@ This folder contains the reusable thumbnail-idea rules for all of TayReese's cha
 
 Read [Universal Thumbnail Idea Rules](UNIVERSAL-THUMBNAIL-IDEA-RULES.md) before creating a thumbnail concept.
 
-The system is simple: identify the video's strongest promise, choose one clear visual that communicates it, use proven packaging principles that fit the niche, and remove anything that does not help.
+**Simple workflow:** The user brings the video title. ChatGPT handles the thumbnail thinking: angle, focal point, visual concept, composition, optional text, what to keep, and what to avoid. The user does not need to prepare a long brief.
 
 ## What this system is for
 
 Use it for any niche, including military, sports, history, education, entertainment, science, business, gaming, and more. The visual style must adapt to the channel and audience. Do not force one competitor's colors, layout, labels, or effects onto every niche.
 
+## Who does what
+
+- **User:** Provide the video title. Extra context, scripts, and reference screenshots are optional.
+- **ChatGPT:** Interpret the title, identify the strongest angle, choose the focal point and composition, develop one recommended thumbnail concept, suggest text if useful, and explain what to keep and avoid.
+
+If an essential detail cannot be determined from the title, ask one brief clarifying question. Otherwise, proceed without making the user do the creative work.
+
 ## Standard workflow
 
-1. Understand the video topic, audience, and main promise.
+1. Understand the title, topic, audience, and promise.
 2. Review the channel's existing visual identity and relevant competitor examples, if supplied.
 3. Extract only repeatable ingredients that appear useful; do not assume a popular design element caused performance.
 4. Develop one strongest thumbnail idea first.
