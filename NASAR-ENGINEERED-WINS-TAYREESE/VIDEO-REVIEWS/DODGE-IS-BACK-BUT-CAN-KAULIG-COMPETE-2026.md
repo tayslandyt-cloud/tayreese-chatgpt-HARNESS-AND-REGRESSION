@@ -21,8 +21,8 @@
 
 ## Findings
 
-### KEEP — candidate opening/hook strength (provisional)
-YouTube Studio reports that around 60% of viewers remain at approximately 0:30, above the channel's typical result. This is the strongest positive signal in the supplied snapshot. Preserve the opening's underlying approach for review and compare it with other videos; do not yet call it a proven reusable formula.
+### KEEP + IMPROVE — candidate opening/hook strength (not a failure)
+YouTube Studio reports that around 60% of viewers remain at approximately 0:30, above the channel's typical result. This is an encouraging signal and an improvement opportunity, not a reason to classify the video as a failure. Use 70%+ at 0:30 as an internal stretch target, not a universal YouTube benchmark. Test and refine the opening across the next 5–10 NASCAR uploads, measuring each at a comparable publication age. The actual script-derived hook type is not yet classified because the script/transcript was not included in the available review evidence.
 
 ### KEEP — relative ranking is encouraging (not proof of an outlier)
 The video is ranked 4th by views among the latest 10 uploads at the supplied measurement age. It is not at the bottom of this comparison. The ranking alone does not establish an outlier or explain why it performed as it did.
@@ -57,4 +57,4 @@ The title is available, but the thumbnail image, script/transcript, impression c
 
 ## Current decision
 
-Keep the opening as a **candidate ingredient to test again**. Do not change the overall thumbnail format or abandon the topic direction based on this single upload. Reassess when the missing analytics and creative assets are available.
+**Classification: IMPROVEMENT IN PROGRESS — NOT A FAILURE.** Keep the opening as a candidate ingredient to test again. Use the next 5–10 NASCAR uploads to improve and evaluate the hook, with 70%+ at 0:30 as an internal stretch target and the channel's own baseline as the main comparison. Do not call the hook a winner or a failure from this one upload. The actual hook type must be identified from the script/transcript, not inferred from retention alone. Do not change the overall thumbnail format or abandon the topic direction based on this single upload. Reassess after the testing window and when the missing analytics and creative assets are available.
