@@ -1,67 +1,60 @@
 # Recent Weak Relative Performers — Competitor Snapshot
 
-Reference date: December 18, 2026. The examples below were listed as six months old or newer and had a snapshot multiplier around 1.0x–1.4x. Metrics are from the user-supplied list and have not been independently verified.
+Reference date: December 18, 2026. This file includes only examples in the supplied list marked six months old or newer, with multipliers around 1.0x–1.4x. Metrics are from the user-supplied snapshot and have not been independently verified.
 
 ## Examples
 
-### 1. Generic departure announcement
-- Title: “🚨 OMG! URGENT! NASCAR JUST ANNOUNCED UNEXPECTED DEPARTURE! FANS ARE SHOCKED!”
-- Age: 9 months — excluded from the active six-month sample.
-- Decision: Do not include in this current folder's evidence set. Keep the general lesson only if newer examples repeat it.
-
-### 2. Carson Hocevar suspension reaction
+### 1. Carson Hocevar suspension reaction
 - Title: “Carson Hocevar FURIOUS on NASCAR after BRUTAL SUSPENSION 🚨 MUST SEE!!”
 - Age: 1 month; 1.3x.
-- Weakness to test: Same driver-versus-NASCAR penalty structure as stronger Bubba Wallace example, but much weaker relative result. The name/topic or conflict alone may not be enough; specificity, consequence, news context and story payoff matter.
+- Weakness to test: Driver-versus-NASCAR penalty structure is also used in stronger examples. The driver and conflict alone may not be enough; the specific trigger, consequence, news context and payoff matter.
 
-### 3. Bubba Wallace suspension reaction
+### 2. Bubba Wallace penalty reaction
 - Title: “Bubba Wallace FURIOUS on NASCAR after BRUTAL PENALTY 🚨 MUST SEE!!”
 - Age: 1 month; 1.0x.
-- Weakness to test: Near-identical generic penalty/reaction formula to other entries. The title does not explain the specific penalty or why this incident matters.
-- Learning: Do not assume the same driver-plus-penalty formula will work every time.
+- Weakness to test: Near-identical generic penalty/reaction formula. The title does not explain the specific penalty or why this incident matters.
+- Learning: Do not assume the same driver-plus-penalty formula works every time.
 
-### 4. Kyle Larson / Hendrick Motorsports conflict
+### 3. Kyle Larson / NASCAR after Phoenix
 - Title: “Kyle Larson FURIOUS With NASCAR After Phoenix DISASTER!”
 - Age: 1 month; 1.1x.
 - Weakness to test: Broad emotional framing, unclear exact dispute and vague “DISASTER” wording.
 - Learning: Identify the actual decision, quote, consequence or unusual detail.
 
-### 5. Kyle Busch replacement
+### 4. Kyle Busch replacement
 - Title: “Kyle Busch Replacement CONFIRMED After SHOCKING NASCAR Discovery! MUST SEE!!”
 - Age: 6 months; 1.0x.
 - Weakness to test: The title withholds who the replacement is and what discovery supports the claim.
-- Freshness: Exactly six months; borderline sample.
+- Freshness: Exactly six months; included under the user's “not over six months” rule.
 
-### 6. Corey Heim / Bubba Wallace verbal conflict
+### 5. Corey Heim / Bubba Wallace verbal conflict
 - Title: ““CLASSLESS Driver!” – Corey Heim FIRES BACK at Bubba Wallace After Saying He’s Not Cup Level”
 - Age: 5 months; 1.4x.
-- Weakness to test: The conflict mechanism resembles stronger driver-to-driver examples, but the relative performance is weaker. The participants, audience relevance, source context and actual story payoff may explain the difference; do not infer that verbal conflict itself is bad.
+- Weakness to test: The conflict mechanism resembles stronger driver-to-driver examples, but the relative result is weaker. Participants' audience relevance, source context and actual story payoff may explain the difference. Do not conclude that verbal conflict itself is bad.
 
-### 7. Shane van Gisbergen replacement
-- Title: “Shane van Gisbergen Replacement CONFIRMED After SHOCKING NASCAR Discovery! MUST SEE!!”
-- Age: 5 months; 3.8x.
-- Decision: This is not a weak performer; do not classify it as a failure. It is a reminder to classify by actual metric, not by title wording alone.
-
-### 8. Brad Keselowski / RCR business angle
+### 6. Brad Keselowski / RCR business angle
 - Title: “The $100M Deal: Brad Keselowski's Plan to Build a New NASCAR Team REVEALED!”
 - Age: 1 month; 1.2x.
 - Weakness to test: A large dollar figure and “REVEALED” do not guarantee a compelling promise. Does the story substantiate the number and explain a meaningful consequence?
 - Learning: A number must add credible specificity, not just decoration.
 
-### 9. Kyle Larson / Hendrick conflict
+### 7. Kyle Larson / Hendrick internal-conflict wording
 - Title: “Kyle Larson LASHES OUT at Hendrick Motorsports after Phoenix DISASTER!”
 - Age: 1 month; 1.1x.
 - Weakness to test: Similar internal-conflict wording to a stronger Martinsville example. The specific trigger and story substance may be the differentiator.
 
-### 10. Brad Keselowski retirement decision
-- Title: “Brad Keselowski DROPS Heartbreaking Retirement BOMBSHELL! Everything Depends On ONE Crucial Decision”
-- Age: 3 months; 2.0x.
-- Decision: Borderline, not a failure. Keep out of the low-performance list; it is a moderate result worth comparing.
+## Borderline examples — do not call failures
 
-### 11. Denny Hamlin retirement decision
-- Title: “Denny Hamlin DROPS Heartbreaking Retirement BOMBSHELL! Everything Depends On ONE Crucial Decision”
-- Age: 3 months; 2.2x.
-- Decision: Borderline, not a failure. Compare against the Brad Keselowski version rather than labeling it weak.
+- “Brad Keselowski DROPS Heartbreaking Retirement BOMBSHELL! Everything Depends On ONE Crucial Decision” — 3 months; 2.0x.
+- “Denny Hamlin DROPS Heartbreaking Retirement BOMBSHELL! Everything Depends On ONE Crucial Decision” — 3 months; 2.2x.
+- “Shane van Gisbergen Replacement CONFIRMED After SHOCKING NASCAR Discovery! MUST SEE!!” — 5 months; 3.8x.
+
+These are not low-performing examples under the stated threshold. They are retained here only as comparison notes and should not be counted in the weak-performer sample.
 
 ## Avoid-list summary
-The clearest lesson is not “never use conflict” or “never use emotional language.” Similar structures show very different multipliers. The safer lesson is to avoid generic, interchangeable packaging and make the exact trigger, stakes and payoff clear.
+
+The lesson is not “never use conflict” or “never use emotional language.” Similar structures show very different multipliers. Avoid generic, interchangeable packaging. Make the exact trigger, stakes and payoff clear, and compare each upload against the competitor's baseline and story context.
+
+## Method limitation
+
+The snapshot does not include impressions, click-through rate, retention, traffic sources or a verified channel median. Low multipliers indicate weaker relative performance in this snapshot, not proof that the topic or script failed.
