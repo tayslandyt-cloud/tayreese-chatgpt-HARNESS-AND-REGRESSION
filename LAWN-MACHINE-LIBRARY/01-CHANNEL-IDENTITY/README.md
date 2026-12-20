@@ -67,18 +67,77 @@ A subject is not yet a story. Every video must choose a clear angle that creates
 
 **Angle test:** State the story in one sentence using a person, company, machine, decision, conflict, mystery, or consequence. If the sentence is only a product description, the angle is not developed enough.
 
-## 5. Story mechanisms — how an episode moves
+## 5. Four story mechanism pillars — how an episode moves
 
-Use one primary story mechanism and, when useful, one secondary mechanism.
+The story mechanism is the narrative engine: the sequence of discoveries, decisions, conflicts, and consequences that carries the viewer through the documentary. Use these **four mechanisms**, aligned directly with the channel's four editorial / brand pillars and four hook types.
 
-- **Mystery → evidence → answer:** Introduce an unanswered question, investigate clues, and resolve it with evidence.
-- **Promise → design → failure or success:** Establish what a machine was meant to do, explain how it was designed, then test the result against the promise.
-- **Problem → engineering response → trade-off:** Show the problem engineers faced, the solution they chose, and what that solution gained or sacrificed.
-- **Rivalry → decision → consequence:** Establish competing interests, identify a pivotal move, and trace its effect on the industry or product.
-- **Prototype → possibility → abandonment:** Show the original idea, why it mattered, what development revealed, and why it did or did not reach production.
-- **Past → turning point → legacy:** Explain the conditions that created a machine or company, the event that changed its path, and what remains important today.
+### Story Mechanism 1 — Hidden History: Mystery → Investigation → Reveal
 
-**Mechanism rule:** Do not force every story into a failure or conspiracy narrative. The actual evidence determines whether the ending is a breakthrough, compromise, dead end, success, or unresolved question.
+**Purpose:** Take the viewer from something unfamiliar or misunderstood to a clear historical discovery.
+
+**Story movement:**
+1. Introduce the mystery, overlooked machine, forgotten origin, or surprising historical question.
+2. Establish the time period, people, company, and circumstances.
+3. Follow the evidence: prototypes, documents, patents, catalogs, photographs, interviews, and contemporary reporting.
+4. Reveal what happened and explain why the story was overlooked or misunderstood.
+5. Show the machine's place in the larger history of lawn equipment.
+
+**Best matching hook:** Hook 1 — The Mystery Question. Hook 2 — The Contradiction / Unexpected Truth can also work.
+
+**Best for:** Forgotten origins, abandoned projects, early prototypes, unusual machines, and overlooked milestones.
+
+### Story Mechanism 2 — Engineering Failures & Hidden Problems: Promise → Design → Problem → Consequence
+
+**Purpose:** Explain what a machine or system was supposed to do, how its design worked, where the problem emerged, and what the evidence shows happened next.
+
+**Story movement:**
+1. Establish the job the machine or component was designed to perform.
+2. Explain the design and the engineering choices behind it.
+3. Identify the documented weakness, failure, trade-off, or unexpected operating problem.
+4. Explain the mechanical cause in understandable terms.
+5. Trace the consequence: repair burden, redesign, recall, changed reputation, discontinued design, or lesson learned.
+
+**Best matching hook:** Hook 3 — The Failure / Consequence. Hook 2 can work when the key is a surprising engineering truth.
+
+**Best for:** Design weaknesses, reliability problems, failed concepts, difficult trade-offs, and engineering lessons.
+
+### Story Mechanism 3 — Company Wars & Industry Secrets: Rivalry → Pressure → Decision → Industry Consequence
+
+**Purpose:** Show how competition and business decisions shaped a machine, a manufacturer, or the direction of the lawn equipment industry.
+
+**Story movement:**
+1. Establish the companies, products, or market forces in competition.
+2. Explain what each side wanted and what pressures it faced.
+3. Identify the documented strategic, manufacturing, engineering, or product decision.
+4. Follow the response from competitors and the consequences for products or the market.
+5. Explain who gained, who lost, and what changed — only where the evidence supports that conclusion.
+
+**Best matching hook:** Hook 4 — The Stakes / Industry Battle. Hook 1 can work when the central question is why a company made a surprising move.
+
+**Best for:** Manufacturer rivalries, acquisitions, market shifts, partnerships, product strategy, and business turning points.
+
+### Story Mechanism 4 — Future of Lawn Technology: Challenge → New Idea → Reality Test → What Comes Next
+
+**Purpose:** Examine what a new technology promises, how it is supposed to work, what limits it today, and what it could realistically change.
+
+**Story movement:**
+1. Define the real-world problem or industry challenge the technology is meant to address.
+2. Introduce the technology and explain how it works.
+3. Examine the claimed benefits and the engineering behind them.
+4. Test those claims against practical realities such as cost, runtime, durability, performance, maintenance, infrastructure, and user needs.
+5. Explain what is already possible, what remains difficult, and what developments could come next.
+
+**Best matching hook:** Hook 4 — The Stakes / Industry Battle. Hook 2 can work when the technology challenges a familiar assumption.
+
+**Best for:** Electric equipment, batteries, robotic and autonomous mowing, new drive systems, automation, and emerging manufacturing technology.
+
+### Story mechanism rules
+
+- Choose one primary mechanism based on the editorial pillar and the strongest evidence.
+- The matching hook is a starting point, not a rigid rule; choose the hook that best expresses the actual story.
+- A story may cross more than one editorial pillar, but keep one primary mechanism so the episode has a clear direction.
+- Do not force a failure, secret, rivalry, or dramatic breakthrough if the sources do not support it.
+- Every mechanism must lead to a meaningful answer, consequence, lesson, or evidence-based view of what comes next.
 
 ## 6. The master documentary script structure
 
