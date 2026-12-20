@@ -237,3 +237,37 @@ Reassess at 48–72 hours, then again around day 7. Capture:
 ### Current decision
 
 **Do not add this video to confirmed WINNING INGREDIENTS or MISTAKES & FAILED VIDEOS yet.** Keep this checkpoint in VIDEO-REVIEWS. The positive view ranking supports continuing to explore evidence-backed NASCAR engineering decisions; the CTR and AVD justify focused investigation, not a wholesale strategy change.
+
+
+## Final classification decision — topic signal (December 19, 2026)
+
+**Folder decision: PROMISING TOPIC / CANDIDATE WINNING INGREDIENT — NOT A CONFIRMED WINNER, NOT A FAILED VIDEO.**
+
+This upload should not be filed as a flop. It also should not yet be promoted to the permanent winning-ingredients playbook. Its first 1 day, 8 hours produced 200 views, 170 more than usual, and a 2-of-10 ranking. That is a positive early view signal. The 1.8% CTR and 1:26 AVD remain concerns to investigate, so the overall video result is mixed.
+
+### What may have attracted attention
+
+The strongest title/topic hook is the **900 HP vs. 800 HP contrast**:
+- **“900 HP”** is the standout curiosity phrase: a large, specific performance number that signals power and raises the question of what NASCAR engines can do.
+- **“800”** creates the contrast: if 900 HP is possible, why is NASCAR testing 800?
+- **“NASCAR”** identifies the audience and subject clearly, but is a broad category keyword rather than the distinctive curiosity trigger.
+- **“Why Is It Only Testing”** supplies the decision gap and makes the number feel like an unresolved engineering question.
+
+### Keyword attribution — important limitation
+
+Do not claim that a search keyword caused the views. The supplied Realtime panel shows approximately 90% Browse features and 8% Suggested videos, while YouTube Search accounts for only 0.5%. This means the early attention was predominantly recommendation-led, not search-led. The title's numbers and curiosity contrast may have helped the video earn interest in browse surfaces, but the available data cannot isolate which word caused impressions or clicks. CTR is 1.8%, so the packaging is not yet validated as a strong click winner.
+
+### Candidate ingredient to test
+
+**Candidate 002 — Specific horsepower number + surprising decision gap**
+- **Source video:** NASCAR Can Make 900 HP. Why Is It Only Testing 800?
+- **Observed signal:** 200 views, 170 more than usual, ranked 2 of 10 after 1 day, 8 hours.
+- **Potential mechanism:** A concrete, high number (“900 HP”) paired with a lower real-world test number (“800”) creates an immediate contradiction and a clear “why?” question.
+- **Status:** PROMISING TOPIC / CANDIDATE — one upload only; not validated.
+- **What to repeat carefully:** Test other evidence-backed NASCAR stories with a specific capability/result versus a surprising official decision, limit, delay or trade-off. Do not force horsepower numbers into unrelated topics.
+- **What to measure:** Impressions, CTR by traffic source, views at comparable ages, first-30-second retention, AVD/APV, and the exact title structure.
+- **Promotion rule:** Evaluate across 5–10 comparable uploads. Promote only if the pattern repeatedly beats the channel's baseline and retention supports it.
+
+### Final filing instruction
+
+Keep this review in VIDEO-REVIEWS. Add Candidate 002 to WINNING-INGREDIENTS as provisional. Do not add this upload to MISTAKES-AND-FAILED-VIDEOS and do not call it a confirmed winning video yet.
