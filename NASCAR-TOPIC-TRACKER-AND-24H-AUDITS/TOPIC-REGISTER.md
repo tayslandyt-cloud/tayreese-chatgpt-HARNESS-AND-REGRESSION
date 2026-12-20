@@ -21,14 +21,15 @@ Append a record for every story/title we research or publish. Preserve the origi
 
 ## Topic 002 — NASCAR international expansion / FIA agreement
 
-- **Status:** HOLD / NOT PUBLISHED. Not a failed video.
-- **Proposed title:** NASCAR Can Now Race Overseas 3 Times a Year. Why Hasn't It?
-- **Alternative title considered:** NASCAR Could Add 3 International Cup Races. What's Holding It Back?
+- **Status:** PINNED / APPROVED FOR TEST — awaiting publication; 24–48-hour performance check pending.
+- **Pinned title to use:** NASCAR Could Add 3 International Cup Races. What's Holding It Back?
+- **Earlier proposed title:** NASCAR Can Now Race Overseas 3 Times a Year. Why Hasn't It?
 - **Story angle:** FIA agreement reportedly allows NASCAR and IndyCar to arrange up to three competitions per season outside North America over a 10-year period. Verify the agreement wording and any current NASCAR statements before scripting.
-- **vidIQ evidence supplied:** keyword score 32 (Low); search volume Very low; competition Low; VPH trend supplied as a metric but no numeric series. Search-term analysis showed 0/44 exact-title matches, 23/44 videos in last 7 days, highest views 235.9K, average views 27.1K, average subscribers 98.6K, average age 2 months. Related keyword scores: “nascar news” 73; “nascar cup series” 51; “breaking sports news usa” 19.
-- **Interpretation:** the exact proposed long-tail phrase has weak search demand. The zero exact-title count is a possible packaging gap, not proof of demand. Low competition paired with very low volume is not a strong SEO opportunity. Could still be a Browse story if the news itself has a strong audience hook, but that has not been demonstrated.
-- **Decision:** hold rather than publish as the next upload. Revisit only if a stronger fresh development, compelling consequence, or competitor-view evidence emerges.
-- **Do not classify as:** failed video, because it was not published.
+- **vidIQ evidence supplied:** keyword score 32 (Low); search volume Very low; competition Low; 0/44 exact-title matches; 23/44 videos in last 7 days; highest views 235.9K; average views 27.1K; average subscribers 98.6K; average age 2 months. Related keyword scores: “nascar news” 73; “nascar cup series” 51; “breaking sports news usa” 19.
+- **Interpretation:** the exact proposed long-tail phrase has weak search demand. The zero exact-title count is a possible packaging gap, not proof of demand. Low competition paired with very low volume is not a strong SEO opportunity. The story is being tested as a potential Browse-led news angle, not as a proven search opportunity.
+- **Decision:** PINNED for a controlled upload test using the title above. After publication, capture the 24-hour checkpoint and again at 48 hours. Compare against same-age channel uploads and inspect impressions, CTR by traffic source, retention, views/rank, traffic mix and subscriber gain.
+- **Doubling-down rule:** if it becomes a genuine outlier versus age-matched channel performance, investigate the specific outlier ingredients (topic timing, consequence, title, thumbnail, hook, traffic source and retention) before repeating or expanding the angle. Do not assume virality from one metric alone.
+- **Current performance status:** NOT YET PUBLISHED / NO PERFORMANCE DATA. This is not a failed video.
 
 ## Other published titles visible in the supplied channel dashboard
 
