@@ -166,3 +166,74 @@ This is a focused evidence extraction, not a claim that every one of the 50 item
 - Reddit provides useful audience tension, but this is not a substitute for YouTube comments or representative fan polling.
 - Before scripting, re-check the latest official NASCAR wording and any post-All-Star test developments; this is a pre-2027 story plan.
 - Preserve TayReese's channel identity: explain the engineering and competitive consequences clearly; do not copy a competitor's title, wording or structure.
+
+
+---
+
+## Performance diagnosis — first 1 day, 8 hours (December 19, 2026)
+
+**Classification: INCONCLUSIVE — early positive view performance, with CTR and retention concerns. Not a confirmed outlier and not a flop.**
+
+### Creator-supplied YouTube Studio snapshot
+
+| Metric | Result |
+|---|---:|
+| Publication age | 1 day, 8 hours |
+| Video length | 16:42 |
+| Views | 200 |
+| Views versus usual | 170 more than usual |
+| Ranking by views | 2 of latest 10 |
+| Engaged views | 38 |
+| Thumbnail CTR | 1.8% |
+| Average view duration | 1:26 |
+| Watch time | 1.2 hours |
+| Subscribers | No gain shown |
+| Realtime views | 200 in the displayed 48-hour panel |
+| Realtime traffic sources | Browse features 90%; Suggested videos 8%; External 1%; YouTube search 0.5%; Other YouTube features 0.5% |
+
+*The traffic-source percentages are from the supplied Realtime panel and may be rounded. They are not a complete impressions-by-source report.*
+
+### Diagnosis by evidence
+
+#### KEEP — topic / initial distribution signal
+
+At this measurement age, the video has 200 views, 170 more than usual, and ranks 2 of 10. This is a meaningful positive early signal against the channel's recent uploads. It supports keeping the engineering-decision angle in consideration. It does not prove the topic alone caused the result or establish a durable outlier.
+
+#### INVESTIGATE — title and thumbnail packaging
+
+CTR is 1.8%. This is the clearest warning sign in the supplied snapshot. The current thumbnail uses the 900 HP / NOT YET contrast with an engine visual, matching the title's central question. However, without impressions, traffic-source-specific CTR, and comparable CTR at the same publication age, we cannot isolate whether the title, thumbnail, audience mix, or broad distribution is responsible. Do not make a permanent thumbnail-format decision from this one result.
+
+#### IMPROVE / INVESTIGATE — audience retention
+
+AVD is 1:26 on a 16:42 video, approximately 8.6% of runtime. This warrants examining the retention graph, especially the first 30 seconds and the first major drop. Aggregate AVD does not identify where viewers leave or prove that the script or hook caused the result. The script/transcript and retention curve are required before assigning a script-level mistake.
+
+#### INVESTIGATE — traffic distribution
+
+The displayed Realtime panel attributes approximately 90% of views to Browse features and 8% to Suggested videos, with very little search traffic. This indicates the visible early traffic is predominantly browse-led, not search-led. It does not establish whether YouTube has exhausted distribution or whether the recommendation audience is well matched. Obtain impressions and CTR by traffic source.
+
+### KEEP / IMPROVE / AVOID / INVESTIGATE ledger
+
+- **KEEP:** The specific engineering question contrasting theoretical 900+ hp capability with NASCAR's 800-hp test. The video is currently 2 of 10 and 170 views above usual, so the angle has a positive early signal.
+- **KEEP:** The channel's engineering-explainer positioning. The story research supports a grounded explanation of power versus durability, cost and whole-car trade-offs.
+- **IMPROVE:** Investigate the low 1.8% CTR. Compare the title and thumbnail against the channel's own uploads at similar ages and by traffic source before changing either.
+- **IMPROVE:** Review the opening and pacing using the retention curve. AVD is currently 1:26; no specific script fault is established.
+- **AVOID:** Do not call this a flop, do not call it a confirmed outlier, and do not declare the thumbnail text pillar a winner or failure from this single snapshot.
+- **AVOID:** Do not rewrite the entire title/thumbnail/script simultaneously. Preserve the current test until enough evidence supports a controlled change.
+- **INVESTIGATE:** Impressions, CTR by source, first-30-second retention, full audience-retention graph, and script/transcript.
+
+### Comparison with the previous Dodge / Kaulig review
+
+The earlier Dodge / Kaulig review recorded 3.5% CTR, 4:38 AVD, 27.0% APV and approximately 60% still watching at 0:30 at its own supplied measurement age (10 days, 18 hours). This 900 HP video currently has 1.8% CTR and 1:26 AVD at only 1 day, 8 hours. These are not age-matched observations, and the 900 HP video's 0:30 retention is not supplied. Treat the comparison as a prompt for investigation, not a controlled conclusion that one title, thumbnail or script is better.
+
+### Next checkpoint and evidence request
+
+Reassess at 48–72 hours, then again around day 7. Capture:
+1. Impressions and CTR split by Browse, Suggested, Search and External.
+2. Audience-retention graph, including the 0:30 point and first major dips.
+3. Average percentage viewed and end-screen/card performance if available.
+4. Views, CTR and AVD for the other nine uploads at comparable publication ages.
+5. The final script/transcript if a hook or storytelling diagnosis is requested.
+
+### Current decision
+
+**Do not add this video to confirmed WINNING INGREDIENTS or MISTAKES & FAILED VIDEOS yet.** Keep this checkpoint in VIDEO-REVIEWS. The positive view ranking supports continuing to explore evidence-backed NASCAR engineering decisions; the CTR and AVD justify focused investigation, not a wholesale strategy change.
