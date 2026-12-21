@@ -54,4 +54,6 @@ Keep the video live and do not make a reactive packaging change yet. The current
 
 ## ChatGPT conversation
 
+- **TayREESE NASCAR Scripts Ideation project:** https://chatgpt.com/g/g-p-6a58d3b88a4c8191a926a25b7b5cac06-tayreese-nascar-scripts-ideation/project
+
 - **Research / production conversation:** https://chatgpt.com/g/g-p-6a58d3b88a4c8191a926a25b7b5cac06-tayreese-nascar-scripts-ideation/shared/c/6b29100e-5bd8-83ea-a0bc-8d46029b7eee?owner_user_id=user-KuBpDMATBNrVibBorJmnqRjr
