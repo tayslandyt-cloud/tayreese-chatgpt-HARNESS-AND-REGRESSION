@@ -2,6 +2,12 @@
 
 This folder is the central experiment log for every NASCAR story/title we seriously consider, publish, or review.
 
+## ChatGPT project folder
+
+**TayREESE NASCAR Scripts Ideation:** https://chatgpt.com/g/g-p-6a58d3b88a4c8191a926a25b7b5cac06-tayreese-nascar-scripts-ideation/project
+
+Use this project folder as the working ChatGPT space for NASCAR story ideation, research, scripting, packaging and related production discussions. Keep the corresponding topic decisions and performance records in this GitHub folder.
+
 ## Purpose
 Keep a record of the story angle, exact title, keyword research, competitor evidence, thumbnail concept, publication time, and performance checkpoints. Use the evidence to distinguish:
 - **WINNER:** repeatedly beats the channel baseline at comparable publication ages, with healthy click and retention signals.
