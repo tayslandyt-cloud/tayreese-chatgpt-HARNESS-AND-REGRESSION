@@ -91,3 +91,8 @@ Copy this block for every new story:
 - “NASCAR Just Gave Teams Control of One of Its Biggest Race-Day Decisions” — 3 views / 3 engaged views / 0 comments.
 
 These dashboard counts are snapshots, not age-matched performance verdicts. Do not classify the international-races upload as a flop from zero views without its exact age, impressions and distribution data.
+
+
+## ChatGPT conversation
+
+- **Research / production conversation:** https://chatgpt.com/g/g-p-6a58d3b88a4c8191a926a25b7b5cac06-tayreese-nascar-scripts-ideation/shared/c/6b29100e-5bd8-83ea-a0bc-8d46029b7eee?owner_user_id=user-KuBpDMATBNrVibBorJmnqRjr
