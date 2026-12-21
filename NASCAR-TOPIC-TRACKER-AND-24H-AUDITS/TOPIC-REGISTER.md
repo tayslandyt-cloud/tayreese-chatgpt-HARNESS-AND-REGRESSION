@@ -66,3 +66,28 @@ Copy this block for every new story:
 - **What needs fixing:**
 - **Next experiment:**
 - **Final classification and evidence:**
+
+
+## Topic 003 — Dodge's 2027 return / engine supplier question
+
+- **Status:** PUBLISHED / INCONCLUSIVE — early checkpoint only.
+- **Published title:** Why Dodge Is Returning to NASCAR Without Its Own Engine
+- **Publication date shown:** December 20, 2026.
+- **Checkpoint supplied:** first 8 hours, 53 minutes (not a 24-hour checkpoint).
+- **Runtime:** 16:40.
+- **Observed:** 38 views; ranked 2 of latest 10; 29 engaged views; 2.8% CTR; 3:37 AVD (about 21.7% of runtime).
+- **Missing:** impressions, CTR by traffic source, traffic-source mix, first-30-second retention, retention curve/APV, watch time and subscriber gain for this specific video.
+- **Interpretation:** 2-of-10 is an encouraging relative rank, while 2.8% CTR deserves investigation. AVD is a signal to inspect alongside the retention graph, not proof of a hook/script problem. Current classification remains INCONCLUSIVE.
+- **Related same-day upload:** “Dodge Is Returning to NASCAR. But Is It Really a Dodge” showed 40 views, 30 engaged views in the supplied video list. Exact age and comparable impressions/CTR/retention were not supplied. These two uploads address closely related Dodge-return/engine-identity questions; possible audience/topic overlap is a hypothesis, not a demonstrated cause.
+- **Historical context, not age-matched:** “NASCAR Can Make 900 HP. Why Is It Only Testing 800?” showed 253 views / 44 engaged views in the current dashboard, and 169 views in the last-48-hours panel. It is a stronger current channel performer, but its publication age differs and cannot be used as a direct 8h53 comparison.
+- **Next evidence:** capture the 24-hour and 48–72-hour Studio snapshots; include impressions and source-specific CTR, source mix, first-30-second retention, APV and retention graph.
+- **Decision:** Keep the video live. Do not change title/thumbnail yet based only on this snapshot. Compare the two Dodge uploads at the same age before deciding whether the packaging or story angle should be adjusted.
+
+## Other published titles — December 21, 2026 dashboard update
+
+- “Dodge Is Returning to NASCAR. But Is It Really a Dodge” — 40 views, 30 engaged views, 0 comments (age at snapshot not supplied).
+- “NASCAR Could Add 3 International Cup Races. What's Holding It Back?” — 0 views / 0 engaged views / 0 comments (age and impressions not supplied; published).
+- “NASCAR Can Make 900 HP. Why Is It Only Testing 800?” — 253 views / 44 engaged views / 2 comments in published-video list; 169 views in last-48-hours panel.
+- “NASCAR Just Gave Teams Control of One of Its Biggest Race-Day Decisions” — 3 views / 3 engaged views / 0 comments.
+
+These dashboard counts are snapshots, not age-matched performance verdicts. Do not classify the international-races upload as a flop from zero views without its exact age, impressions and distribution data.
