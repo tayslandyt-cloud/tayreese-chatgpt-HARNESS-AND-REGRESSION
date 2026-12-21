@@ -2,7 +2,15 @@
 
 **Pinned title:** NASCAR Could Add 3 International Cup Races. What's Holding It Back?
 
-**Current status:** Awaiting publication. Do not enter performance results until the video is live.
+**Current status:** PUBLISHED — initial dashboard snapshot only; full 24-hour review pending.
+
+## Initial publication snapshot — December 21, 2026
+- Published title: NASCAR Could Add 3 International Cup Races. What's Holding It Back?
+- Dashboard: 0 views, 0 engaged views, 0 comments.
+- Exact video age: not supplied.
+- Impressions / CTR / traffic sources / retention: not supplied.
+- Classification: INCONCLUSIVE. Zero views without age and impressions is not evidence of a failed topic.
+- Next action: capture exact age, impressions, CTR by source, traffic mix, AVD/APV and first-30-second retention at the 24-hour checkpoint.
 
 ## Video details
 - Video URL / ID:
