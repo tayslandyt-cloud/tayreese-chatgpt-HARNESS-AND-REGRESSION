@@ -50,3 +50,8 @@ The same dashboard lists “Dodge Is Returning to NASCAR. But Is It Really a Dod
 ## Decision
 
 Keep the video live and do not make a reactive packaging change yet. The current signal is mixed: rank is encouraging, CTR needs context, and retention needs the graph. No confirmed winning ingredient or confirmed mistake is added to the permanent ledgers from this checkpoint.
+
+
+## ChatGPT conversation
+
+- **Research / production conversation:** https://chatgpt.com/g/g-p-6a58d3b88a4c8191a926a25b7b5cac06-tayreese-nascar-scripts-ideation/shared/c/6b29100e-5bd8-83ea-a0bc-8d46029b7eee?owner_user_id=user-KuBpDMATBNrVibBorJmnqRjr
